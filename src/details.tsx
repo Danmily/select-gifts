@@ -1,0 +1,253 @@
+import { useState } from 'react'
+import {
+  ArrowUpRight,
+  Check,
+  Copy,
+  ExternalLink,
+  Heart,
+  Lightbulb,
+  Printer,
+  ShoppingBag,
+  Trash2,
+  Download,
+} from 'lucide-react'
+import { Dialog, photo } from './common'
+import { gifts, jdSearch, offerUrl, price, taobao, type Gift, type Offer } from './catalog'
+import { asText, choices, saveCSV, type Favorite } from './list'
+
+export type Detail = { g: Gift; offers: Offer[]; initial?: Offer }
+type Save = (g: Gift, o?: Offer) => void
+export function Details({
+  item,
+  saved,
+  save,
+  close,
+}: {
+  item: Detail
+  saved?: Favorite
+  save: Save
+  close: () => void
+}) {
+  const { g, offers } = item
+  const [offer, set] = useState(
+    item.initial || offers.find((x) => x === g.offers[saved?.index ?? -1]) || offers[0],
+  )
+  const same = g.offers[saved?.index ?? -1] === offer
+  const [all, expand] = useState(false)
+  return (
+    <Dialog title={g.title} cls="detail" close={close}>
+      <div className="detail-photo">
+        <img src={photo(g.id)} alt={g.title + '示意图'} />
+        <div className="detail-copy">
+          <div className="labels">
+            {[g.category, ...g.styles].map((x) => (
+              <span key={x}>{x}</span>
+            ))}
+          </div>
+          <h2>{g.title}</h2>
+          <strong className="money">{price(offers)}</strong>
+          <small>参考价</small>
+          <p>{g.reason}。</p>
+          <div className="tip">
+            <Lightbulb size={17} />
+            {g.tip}
+          </div>
+        </div>
+      </div>
+      <div className="variant-panel">
+        <div className="row-title">
+          <h3>选一个参考款</h3>
+          <a target="_blank" rel="noreferrer" href={g.source}>
+            京东参考来源 <ExternalLink size={13} />
+          </a>
+        </div>
+        <div className="variants">
+          {(all ? g.offers : offers).map((x) => (
+            <button
+              key={x.name + x.price}
+              aria-pressed={offer === x}
+              onClick={() => set(x)}
+              className={offer === x ? 'active' : ''}
+            >
+              <span className="radio">{offer === x && <Check size={13} />}</span>
+              <span>
+                {x.name}
+                {!offers.includes(x) && <small>当前筛选外</small>}
+              </span>
+              <b>¥{x.price}</b>
+            </button>
+          ))}
+        </div>
+        {offers.length < g.offers.length && !all && (
+          <button onClick={() => expand(true)} className="link more">
+            另看 {g.offers.length - offers.length} 个筛选外的款式
+          </button>
+        )}
+        <div className="fine detail-note">
+          图片为 AI 示意图，具体外观、价格和库存以商家为准。
+          <a href={jdSearch(g.title)} target="_blank" rel="noreferrer">
+            京东比价 <ArrowUpRight size={13} />
+          </a>
+        </div>
+        <div className="actions detail-actions">
+          <button
+            className={'outline' + (same ? ' love' : '')}
+            onClick={() => save(g, same ? undefined : offer)}
+          >
+            <Heart size={18} fill={same ? 'currentColor' : 'none'} />
+            {same ? '移出清单' : saved ? '更新清单' : '加入清单'}
+          </button>
+          <a className="outline" href={taobao(offer.name)} target="_blank" rel="noreferrer">
+            淘宝比价
+            <ArrowUpRight size={15} />
+          </a>
+          <a className="primary" href={offerUrl(offer)} target="_blank" rel="noreferrer">
+            <ShoppingBag size={17} />
+            {offer.sku ? '去京东看看' : '京东搜同款'}
+          </a>
+        </div>
+      </div>
+    </Dialog>
+  )
+}
+type ListProps = {
+  entries: Favorite[]
+  save: Save
+  open: (i: Detail) => void
+  home: () => void
+  notice: (msg: string) => void
+}
+export function MyList({ entries, save, open, home, notice }: ListProps) {
+  const items = choices(entries)
+  const [manual, show] = useState(false)
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(asText(items))
+      notice('清单和商品链接已复制')
+    } catch {
+      show(true)
+    }
+  }
+  return (
+    <section className="list-page">
+      <div className="list-head">
+        <div>
+          <h1>
+            我的清单 <span>{items.length}</span>
+          </h1>
+          <p>保存在当前浏览器中，换设备前可以先导出。</p>
+        </div>
+        {items.length > 0 && (
+          <div className="actions">
+            <button className="outline" onClick={() => saveCSV(items)}>
+              <Download size={17} />
+              导出 CSV
+            </button>
+            <button className="outline" onClick={() => window.print()}>
+              <Printer size={17} />
+              打印
+            </button>
+            <button className="primary" onClick={copy}>
+              <Copy size={17} />
+              复制分享
+            </button>
+          </div>
+        )}
+      </div>
+      {items.length === 0 ? (
+        <div className="empty">
+          <Heart size={39} />
+          <h2>还没收藏礼物</h2>
+          <p>点礼物右上角的爱心，喜欢的礼物就会出现在这里。</p>
+          <button className="primary" onClick={home}>
+            去发现礼物
+          </button>
+        </div>
+      ) : (
+        <>
+          <div className="list-total">
+            <span>全部购买的参考合计</span>
+            <strong>¥{Math.round(items.reduce((sum, x) => sum + x.offer.price, 0) * 100) / 100}</strong>
+            <small>每款按所选型号计一件</small>
+          </div>
+          {items.map(({ g, offer }) => (
+            <article key={g.id} className="saved-row">
+              <button
+                className="saved-info"
+                onClick={() => open({ g, offers: g.offers, initial: offer })}
+              >
+                <img src={photo(g.id)} alt={g.title} />
+                <div>
+                  <h3>{g.title}</h3>
+                  <p>{g.reason}</p>
+                  <span className="print-only">{offer.name}</span>
+                </div>
+              </button>
+              <select
+                aria-label={g.title + '型号'}
+                value={g.offers.indexOf(offer)}
+                onChange={(e) => save(g, g.offers[+e.target.value])}
+              >
+                {g.offers.map((x, i) => (
+                  <option key={i} value={i}>
+                    {x.name}
+                  </option>
+                ))}
+              </select>
+              <strong>¥{offer.price}</strong>
+              <a target="_blank" href={offerUrl(offer)} rel="noreferrer">
+                {offer.sku ? '去京东' : '搜同款'}
+                <ArrowUpRight size={15} />
+              </a>
+              <button className="icon" aria-label={'移除' + g.title} onClick={() => save(g)}>
+                <Trash2 size={18} />
+              </button>
+            </article>
+          ))}
+          <button className="outline continue" onClick={home}>
+            继续选礼物
+          </button>
+        </>
+      )}
+      {manual && (
+        <Dialog title="复制分享" close={() => show(false)}>
+          <div className="modal-pad">
+            <h2>复制分享</h2>
+            <p>浏览器限制了自动复制，请选中下方文字复制。</p>
+            <textarea
+              readOnly
+              rows={10}
+              value={asText(items)}
+              onFocus={(e) => e.target.select()}
+              aria-label="清单内容"
+            />
+          </div>
+        </Dialog>
+      )}
+    </section>
+  )
+}
+export function About({ close }: { close: () => void }) {
+  return (
+    <Dialog title="数据与隐私" close={close}>
+      <div className="modal-pad about">
+        <h2>数据与隐私</h2>
+        <h4>价格从哪里来？</h4>
+        <p>
+          收录 {gifts.length} 个礼物方向和 {gifts.flatMap((x) => x.offers).length}{' '}
+          个京东公开选购页样本（2026 年 12
+          月整理）。卡片价格取当前匹配样本的最低价和最高价，不代表实时售价。可以在每款详情里查看来源。
+        </p>
+        <h4>为什么推荐给我？</h4>
+        <p>
+          按关系、品类、关键词、预算和排除项筛选，再按兴趣和心意排序。性别选填，只用于同等条件下调整顺序。示例图片由
+          AI 生成，颜色与包装请以商家为准。
+        </p>
+        <h4>我的信息存在哪？</h4>
+        <p>
+          选礼助手使用本地关键词规则，收藏留在当前浏览器。只有主动打开外部商品页或搜索页时才会访问电商平台。
+        </p>
+      </div>
+    </Dialog>
+  )
+}
