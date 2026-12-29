@@ -2,7 +2,9 @@
 
 用预算、关系和兴趣挑生日礼物。可以先逛图册，也可以和选礼助手一起缩小范围，最后把选中的具体型号保存成清单。
 
-**[下载网页版](https://github.com/Danmily/select-gifts/raw/refs/heads/main/release/select-gifts.html)**　下载后用浏览器打开，无需安装。图片、筛选和选礼助手可离线使用。查看商家价格需要联网。
+**[在线打开礼物派](https://danmily.github.io/select-gifts/)**　手机和电脑均可直接访问。
+
+[下载离线版](https://github.com/Danmily/select-gifts/raw/refs/heads/main/release/select-gifts.html) 后用浏览器打开，无需安装。图片、筛选和选礼助手可离线使用。查看商家价格需要联网。
 
 ![礼物派首页](docs/preview.webp)
 
@@ -55,6 +57,7 @@ npm run test:ui
 ```
 
 - 构建生成 `dist/` 静态站点和 [release/select-gifts.html](release/select-gifts.html) 单文件离线版。托管时发布整个 `dist/`，也支持子目录。根目录的 `index.html` 是构建模板。
+- GitHub Pages 从 [gh-pages 分支](https://github.com/Danmily/select-gifts/tree/gh-pages) 的根目录发布。更新网站时，在 `main` 上完成测试和构建后，把 `dist/` 的内容同步到 `gh-pages` 根目录，保留 `.nojekyll` 并推送该分支。仅推送 `main` 不会更新线上页面。
 - 浏览器测试使用本机 Chrome 的临时配置，在 1366、390 和 320 像素宽度验证选礼、筛选、换款、收藏持久化、CSV 和离线图片。截图保存在 `test-results/`。
 - 维护商品请编辑 `src/gifts.json`，保留稳定的数字 ID、型号名、价格来源、推荐理由和选购提示，按价格升序排列 offers。没有确定商品编号时省略 sku，系统自动使用搜索链接。配图放在 `public/images/编号.webp`。更新后重新测试、构建并提交离线版。
 - 选礼规则在 `src/catalog.ts`，清单存储与导出在 `src/list.ts`，问答、款式和清单界面分别见 `src/guide.tsx`、`src/details.tsx`。运行时依赖许可见 [第三方声明](THIRD_PARTY_NOTICES.txt)。
