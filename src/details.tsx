@@ -12,7 +12,18 @@ import {
   Download,
 } from 'lucide-react'
 import { Dialog, photo } from './common'
-import { gifts, jdSearch, offerUrl, price, taobao, type Gift, type Offer } from './catalog'
+import {
+  estimate,
+  marketCount,
+  sourceFor,
+  gifts,
+  jdSearch,
+  offerUrl,
+  price,
+  taobao,
+  type Gift,
+  type Offer,
+} from './catalog'
 import { asText, choices, saveCSV, type Favorite } from './list'
 
 export type Detail = { g: Gift; offers: Offer[]; initial?: Offer }
@@ -32,6 +43,8 @@ export function Details({
   const [offer, set] = useState(
     item.initial || offers.find((x) => x === g.offers[saved?.index ?? -1]) || offers[0],
   )
+  const event = g.kind === 'experience'
+  const source = sourceFor(g, offer)
   const same = g.offers[saved?.index ?? -1] === offer
   const [all, expand] = useState(false)
   return (
@@ -46,7 +59,7 @@ export function Details({
           </div>
           <h2>{g.title}</h2>
           <strong className="money">{price(offers)}</strong>
-          <small>参考价</small>
+          <small>{estimate(g)}</small>
           <p>{g.reason}。</p>
           <div className="tip">
             <Lightbulb size={17} />
@@ -56,15 +69,22 @@ export function Details({
       </div>
       <div className="variant-panel">
         <div className="row-title">
-          <h3>选一个参考款</h3>
-          <a target="_blank" rel="noreferrer" href={g.source}>
-            京东参考来源 <ExternalLink size={13} />
-          </a>
+          <h3>{g.kind ? '选择预算方案' : g.offers.length > 1 ? '选一个参考款' : '参考款'}</h3>
+          {!(g.kind === 'plan' && !source.includes('hua.com')) && (
+            <a
+              target="_blank"
+              rel="noreferrer"
+              href={source}
+              title={offer.reference ? '京东选购指南' : g.sourceTitle}
+            >
+              {event ? '体验参考' : g.kind ? '花材搭配' : '京东参考来源'} <ExternalLink size={13} />
+            </a>
+          )}
         </div>
         <div className="variants">
           {(all ? g.offers : offers).map((x) => (
             <button
-              key={x.name + x.price}
+              key={x.sku || x.name}
               aria-pressed={offer === x}
               onClick={() => set(x)}
               className={offer === x ? 'active' : ''}
@@ -84,10 +104,25 @@ export function Details({
           </button>
         )}
         <div className="fine detail-note">
-          图片为 AI 示意图，具体外观、价格和库存以商家为准。
-          <a href={jdSearch(g.title)} target="_blank" rel="noreferrer">
-            京东比价 <ArrowUpRight size={13} />
-          </a>
+          {g.kind
+            ? '预算由编辑估算，图片为 AI 示意图。请按当地档期、人数或规格询价。'
+            : '图片为 AI 示意图，具体外观、价格和库存以商家为准。'}
+          {event && (
+            <a target="_blank" href={source} rel="noreferrer">
+              {g.sourceTitle} <ArrowUpRight size={13} />
+            </a>
+          )}
+          {g.inspiration && (
+            <a target="_blank" href={g.inspiration} rel="noreferrer">
+              {g.inspiration.includes('hua.com') ? '花礼网搭配示例' : '灵感阅读'}{' '}
+              <ArrowUpRight size={13} />
+            </a>
+          )}
+          {!g.kind && (
+            <a href={jdSearch(g.title)} target="_blank" rel="noreferrer">
+              京东比价 <ArrowUpRight size={13} />
+            </a>
+          )}
         </div>
         <div className="actions detail-actions">
           <button
@@ -97,13 +132,18 @@ export function Details({
             <Heart size={18} fill={same ? 'currentColor' : 'none'} />
             {same ? '移出清单' : saved ? '更新清单' : '加入清单'}
           </button>
-          <a className="outline" href={taobao(offer.name)} target="_blank" rel="noreferrer">
-            淘宝比价
+          <a
+            className="outline"
+            href={event ? source : taobao(g.kind ? g.title : offer.name)}
+            target="_blank"
+            rel="noreferrer"
+          >
+            {event ? '看案例' : '淘宝比价'}
             <ArrowUpRight size={15} />
           </a>
           <a className="primary" href={offerUrl(offer)} target="_blank" rel="noreferrer">
             <ShoppingBag size={17} />
-            {offer.sku ? '去京东看看' : '京东搜同款'}
+            {event ? '地图找店' : offer.sku ? '去京东看看' : '京东搜索'}
           </a>
         </div>
       </div>
@@ -166,9 +206,11 @@ export function MyList({ entries, save, open, home, notice }: ListProps) {
       ) : (
         <>
           <div className="list-total">
-            <span>全部购买的参考合计</span>
+            <span>清单预估合计</span>
             <strong>¥{Math.round(items.reduce((sum, x) => sum + x.offer.price, 0) * 100) / 100}</strong>
-            <small>每款按所选型号计一件</small>
+            <small>
+              {items.some((x) => !!x.g.kind) ? '含筹备或体验预算，需另询价' : '每款按所选型号计一件'}
+            </small>
           </div>
           {items.map(({ g, offer }) => (
             <article key={g.id} className="saved-row">
@@ -178,7 +220,10 @@ export function MyList({ entries, save, open, home, notice }: ListProps) {
               >
                 <img src={photo(g.id)} alt={g.title} />
                 <div>
-                  <h3>{g.title}</h3>
+                  <h3>
+                    {g.title}
+                    {g.kind && <small> · {estimate(g)}</small>}
+                  </h3>
                   <p>{g.reason}</p>
                   <span className="print-only">{offer.name}</span>
                 </div>
@@ -196,7 +241,7 @@ export function MyList({ entries, save, open, home, notice }: ListProps) {
               </select>
               <strong>¥{offer.price}</strong>
               <a target="_blank" href={offerUrl(offer)} rel="noreferrer">
-                {offer.sku ? '去京东' : '搜同款'}
+                {g.kind === 'experience' ? '找场地' : offer.sku ? '去京东' : '搜同款'}
                 <ArrowUpRight size={15} />
               </a>
               <button className="icon" aria-label={'移除' + g.title} onClick={() => save(g)}>
@@ -234,9 +279,9 @@ export function About({ close }: { close: () => void }) {
         <h2>数据与隐私</h2>
         <h4>价格从哪里来？</h4>
         <p>
-          收录 {gifts.length} 个礼物方向和 {gifts.flatMap((x) => x.offers).length}{' '}
-          个京东公开选购页样本（2026 年 12
-          月整理）。卡片价格取当前匹配样本的最低价和最高价，不代表实时售价。可以在每款详情里查看来源。
+          共 {gifts.length} 个方向，含 {marketCount} 条京东商品参考记录和{' '}
+          {gifts.filter((g) => g.kind).length} 个按预算策划的方向。2026 年 12
+          月整理，价格区间取当前匹配款的最低与最高值。体验与筹备预算是编辑估算，详情中的网站和报道供了解项目，实际收费请咨询商家。
         </p>
         <h4>为什么推荐给我？</h4>
         <p>

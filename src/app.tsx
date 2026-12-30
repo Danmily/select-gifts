@@ -2,6 +2,14 @@ import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { createRoot } from 'react-dom/client'
 import {
   ArrowRight,
+  Flower2,
+  Tickets,
+  Fingerprint,
+  Scissors,
+  PawPrint,
+  Baby,
+  Landmark,
+  CookingPot,
   ArrowUp,
   ArrowUpDown,
   Check,
@@ -45,12 +53,30 @@ import {
   type Offer,
   type Result,
 } from './catalog'
-import { key, loadList, persist } from './list'
+import { key, loadList, persist, saveCSV, entireLibrary } from './list'
 import { About, Details, MyList, type Detail } from './details'
 import { BudgetGuide, Guide } from './guide'
+import { Surprises } from './surprises'
 import './style.css'
 
-const categoryIcons = [LayoutGrid, Headphones, SprayCan, House, Gem, Coffee, TentTree, Gamepad2]
+const categoryIcons = [
+  LayoutGrid,
+  Flower2,
+  Tickets,
+  Fingerprint,
+  Scissors,
+  Headphones,
+  Coffee,
+  SprayCan,
+  House,
+  Gem,
+  TentTree,
+  Gamepad2,
+  PawPrint,
+  Baby,
+  Landmark,
+  CookingPot,
+]
 const sorts = ['综合推荐', '价格从低到高', '价格从高到低']
 function Hero({ start }: { start: () => void }) {
   return (
@@ -159,10 +185,23 @@ function FiltersBar({ f, patch }: { f: Filters; patch: Patch }) {
           </>
         )}
       </Dropdown>
-      <Dropdown label={budgetLabel(f)} icon={<Wallet />} active={!!f.min || f.max !== null} cls="budget">
+      <Dropdown
+        label={budgetLabel(f)}
+        icon={<Wallet />}
+        active={!!f.min || f.max !== null || f.marketOnly}
+        cls="budget"
+      >
         {(close) => (
           <>
             <h4>单件预算</h4>
+            <label className="actual-only">
+              <input
+                type="checkbox"
+                checked={f.marketOnly}
+                onChange={(e) => patch({ marketOnly: e.currentTarget.checked })}
+              />
+              只看有商品参考价的礼物
+            </label>
             <BudgetEditor
               f={f}
               onSelect={(v) => {
@@ -211,6 +250,9 @@ function Card({
     <article className="card">
       <button className="show" onClick={open}>
         <div className="frame">
+          {g.kind && (
+            <span className="estimate">{g.kind === 'experience' ? '体验预算' : '筹备预算'}</span>
+          )}
           <img src={photo(g.id)} alt="" loading={priority ? 'eager' : 'lazy'} />
         </div>
         <div className="caption">
@@ -235,6 +277,7 @@ function Card({
 }
 function Applied({ f, patch, reset }: { f: Filters; patch: Patch; reset: () => void }) {
   const chips: [string, Partial<Filters>][] = []
+  if (f.marketOnly) chips.push(['仅商品参考价', { marketOnly: false }])
   if (f.who) chips.push([f.who, { who: '' }])
   if (f.gender) chips.push([f.gender, { gender: '' }])
   if (f.min || f.max !== null) chips.push([budgetLabel(f), { min: 0, max: null }])
@@ -259,15 +302,19 @@ function Applied({ f, patch, reset }: { f: Filters; patch: Patch; reset: () => v
   )
 }
 function App() {
-  const [f, set] = useState({ ...defaults }),
+  const [f, set] = useState({
+      ...defaults,
+      category: location.hash === '#flowers' ? '鲜花绿植' : '全部',
+    }),
     [guided, guideMode] = useState(false)
-  const [modal, show] = useState(''),
+  const [modal, show] = useState(location.hash === '#surprises' ? 'surprises' : ''),
     [detail, open] = useState<Detail>()
   const [saved, update] = useState(loadList)
   const [list, showList] = useState(location.hash === '#list')
   const [message, setMsg] = useState(''),
     timer = useRef<number>()
   const [limit, more] = useState(16)
+  const [expanded, expand] = useState(false)
   const [up, setUp] = useState(false)
   const search = useRef<HTMLInputElement>(null)
   const catalog = useRef<HTMLElement>(null)
@@ -295,7 +342,8 @@ function App() {
     function back() {
       showList(location.hash === '#list')
       open(undefined)
-      show('')
+      show(location.hash === '#surprises' ? 'surprises' : '')
+      if (location.hash === '#flowers') patch({ ...defaults, category: '鲜花绿植' })
     }
     function sync(e: StorageEvent) {
       if (e.key === key) update(loadList())
@@ -346,6 +394,7 @@ function App() {
     )
   }
   function close() {
+    if (location.hash === '#surprises') history.replaceState(null, '', '#discover')
     show('')
     open(undefined)
   }
@@ -405,6 +454,7 @@ function App() {
               发现礼物
             </button>
             <button onClick={start}>选礼助手</button>
+            <button onClick={() => show('surprises')}>惊喜方案</button>
             <button onClick={() => show('budget')}>预算指南</button>
           </nav>
           <div className="flex-space" />
@@ -470,7 +520,7 @@ function App() {
                 </div>
                 <FiltersBar f={f} patch={patch} />
               </div>
-              <div className="categories">
+              <div className={'categories' + (expanded ? ' expanded' : '')}>
                 {categories.map((x, i) => {
                   const Icon = categoryIcons[i]
                   return (
@@ -485,6 +535,10 @@ function App() {
                     </button>
                   )
                 })}
+                <button className="all-kinds" aria-expanded={expanded} onClick={() => expand(!expanded)}>
+                  {expanded ? '收起' : '更多分类'}
+                  <ChevronDown size={14} />
+                </button>
               </div>
               <Applied f={f} patch={patch} reset={reset} />
               {guided && results.length > 0 && nextOptions.length > 0 && (
@@ -535,7 +589,16 @@ function App() {
                 <div className="empty">
                   <SearchX size={43} />
                   <h2>没找到合适的礼物</h2>
-                  <p>可以移除上方的一项条件，或让选礼助手重新帮你挑。</p>
+                  <p>
+                    {f.max === 0
+                      ? '想用身边已有的物品准备生日，可以看看不花钱的方案。'
+                      : '可以移除上方的一项条件，或让选礼助手重新帮你挑。'}
+                  </p>
+                  {f.max === 0 && (
+                    <button className="link" onClick={() => show('free')}>
+                      看不花钱的惊喜方案
+                    </button>
+                  )}
                   <div className="actions">
                     <button className="outline" onClick={reset}>
                       清空筛选
@@ -564,7 +627,7 @@ function App() {
                 </div>
               )}
               {results.length > limit && (
-                <button className="load outline" onClick={() => more(limit + 16)}>
+                <button className="load outline" onClick={() => more(limit + 32)}>
                   查看更多礼物
                   <ChevronDown size={17} />
                 </button>
@@ -578,7 +641,8 @@ function App() {
           <Present size={16} />
           礼物派
         </span>
-        <span>AI 示意图 · 京东样本参考价，实际以商品页为准</span>
+        <span>AI 示意图 · 商品参考价与活动预算请以实际报价为准</span>
+        <button onClick={() => saveCSV(entireLibrary(), '礼物派全库.csv')}>导出全部礼物</button>
         <button onClick={() => show('about')}>数据与隐私</button>
       </footer>
       {up && (
@@ -599,6 +663,29 @@ function App() {
       )}
       {modal === 'budget' && (
         <BudgetGuide close={close} choose={(v) => finish({ ...defaults, ...v }, false)} />
+      )}
+      {(modal === 'surprises' || modal === 'free') && (
+        <Surprises
+          free={modal === 'free'}
+          close={close}
+          saved={saved}
+          add={(ids) => {
+            const added = ids
+              .filter((id) => !saved.some((x) => x.id === id))
+              .map((id) => ({ id, index: 0 }))
+            const next = [...added, ...saved]
+            update(next)
+            notice(
+              !persist(next)
+                ? '无法写入浏览器，清单仅本次有效'
+                : added.length
+                  ? '组合已加入清单，保留你此前选择的款式'
+                  : '组合已在清单中',
+            )
+            close()
+            goList(true)
+          }}
+        />
       )}
       {modal === 'about' && <About close={close} />}
       {detail && (

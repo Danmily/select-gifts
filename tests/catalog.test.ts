@@ -8,6 +8,8 @@ import {
   gifts,
   inBudget,
   offerUrl,
+  sourceFor,
+  marketCount,
   parseWish,
   recipients,
   select,
@@ -25,12 +27,20 @@ test('所有礼物有图、理由、提示、来源与按价格排序的型号',
     assert.ok(categories.includes(g.category))
     assert.ok(g.recipients.every((x) => recipients.includes(x)))
     assert.ok(g.interests.every((x) => interests.includes(x)))
-    assert.match(g.source, /^https:\/\/dir\.jd\.com\/guide\//)
-    assert.ok(g.offers.length >= 2)
+    assert.ok(g.sourceTitle.trim())
+    assert.equal(new URL(g.source).protocol, 'https:')
+    if (!g.kind) assert.match(g.source, /^https:\/\/dir\.jd\.com\/guide\//)
+    if (g.inspiration) assert.equal(new URL(g.inspiration).protocol, 'https:')
+    assert.ok(g.offers.length >= (g.kind || g.id <= 63 ? 2 : 1))
+    assert.equal(new Set(g.offers.map((o) => o.sku || o.name)).size, g.offers.length)
     g.offers.forEach((o, i) => {
       assert.ok(o.name && o.price > 0)
       if (i) assert.ok(g.offers[i - 1].price <= o.price)
-      assert.match(offerUrl(o), /^https:\/\/(item|search)\.jd\.com\//)
+      if (g.kind === 'experience') {
+        assert.equal(new URL(offerUrl(o)).hostname, 'uri.amap.com')
+        assert.ok(new URL(offerUrl(o)).searchParams.get('keyword'))
+      } else assert.match(offerUrl(o), /^https:\/\/(item|search)\.jd\.com\//)
+      if (!g.kind) assert.match(sourceFor(g, o), /^https:\/\/dir\.jd\.com\/guide\//)
     })
   }
 })
@@ -102,4 +112,36 @@ test('导出使用收藏时的具体型号、商品链接，丢弃不存在的�
   assert.equal(records.length, 1)
   assert.ok(asText(records).includes('¥659'))
   assert.ok(asText(records).includes(offerUrl(gifts[0].offers[1])))
+})
+
+test('花材、预约、手作和宠物能按场景找到，保留价格类型和出处', () => {
+  assert.ok(gifts.length >= 255 && marketCount >= 800)
+  for (const category of categories.slice(1)) assert.ok(gifts.some((g) => g.category === category))
+  for (const [wish, id] of [
+    ['给妈妈送花，100元以内', 66],
+    ['给闺蜜想送向日葵，预算150元', 65],
+    ['送女朋友一节双人陶艺课，200以内', 80],
+    ['朋友喜欢拼豆', 119],
+    ['家里养猫，想买猫爬架', 224],
+  ] as const) {
+    const f = { ...defaults, ...parseWish(wish) }
+    assert.ok(
+      shortlist(select(f), f).some((r) => r.g.id === id),
+      wish,
+    )
+  }
+  const text = asText(
+    choices([
+      { id: 80, index: 0 },
+      { id: 98, index: 1 },
+      { id: 66, index: 1 },
+    ]),
+  )
+  for (const word of ['体验预算', '筹备预算', '参考价', 'huodong.com', 'uri.amap.com', 'item.jd.com'])
+    assert.ok(text.includes(word))
+  assert.ok(
+    select({ ...defaults, category: '鲜花绿植', avoid: ['香味'] }).every(
+      (x) => !x.g.flags.includes('香味'),
+    ),
+  )
 })

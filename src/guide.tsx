@@ -25,7 +25,7 @@ const steps = [
 ]
 const help = [
   '选一个关系，或者直接说说你的想法。',
-  '按单件商品的参考价筛选，可以只填最高价。',
+  '按单件参考价或活动预算筛选，可以只填最高价。',
   '可多选，不确定也可以跳过。',
   '最后再排除几样不合适的礼物。',
 ]
@@ -59,6 +59,7 @@ export function Guide({
   const summary = [
     f.who,
     f.gender,
+    f.marketOnly ? '仅商品参考价' : '',
     f.q,
     f.category !== '全部' ? f.category : '',
     f.max !== null || f.min ? budgetLabel(f) : '',
@@ -263,7 +264,7 @@ export function BudgetGuide({ close, choose }: { close: () => void; choose: Patc
             )
           })}
         </div>
-        <p className="fine">按京东样本价归类，同款礼物的不同型号可能出现在多个价格段。</p>
+        <p className="fine">包含商品参考价和筹备预算。同一礼物的不同款式可能横跨多个价位。</p>
       </div>
     </Dialog>
   )

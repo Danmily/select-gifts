@@ -1748,3 +1748,301 @@ a.outline,
     font-size: 20px;
   }
 }
+
+/* Gift types, editorial budgets and surprise plans */
+.categories {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+}
+.categories button {
+  padding: 0 4px;
+}
+.categories .all-kinds {
+  display: none;
+}
+.categories button:nth-child(2) svg {
+  color: #ba536a;
+}
+.categories button:nth-child(3) svg {
+  color: #b87d3e;
+}
+.categories button:nth-child(4) svg {
+  color: #9764a5;
+}
+.categories button:nth-child(5) svg {
+  color: #588f85;
+}
+.categories button:nth-child(6) svg {
+  color: #5278be;
+}
+.categories button:nth-child(7) svg {
+  color: #a47854;
+}
+.categories button:nth-child(8) svg {
+  color: #ca7283;
+}
+.categories button:nth-child(9) svg {
+  color: #96885e;
+}
+.categories button:nth-child(10) svg {
+  color: #a06d92;
+}
+.categories button:nth-child(11) svg {
+  color: #5c8e5a;
+}
+.categories button:nth-child(12) svg {
+  color: #6786b9;
+}
+.categories button:nth-child(13) svg {
+  color: #b37152;
+}
+.categories button:nth-child(14) svg {
+  color: #cb9054;
+}
+.categories button:nth-child(15) svg {
+  color: #8c719e;
+}
+.categories button:nth-child(16) svg {
+  color: #6b8d7c;
+}
+.categories button.active svg {
+  color: inherit;
+}
+.frame {
+  position: relative;
+}
+.estimate {
+  position: absolute;
+  z-index: 1;
+  top: 12px;
+  left: 12px;
+  padding: 4px 8px;
+  background: #fffcf5ec;
+  color: #725034;
+  border-radius: 8px;
+  font-size: 12px;
+}
+.caption h3 {
+  max-width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.caption p {
+  white-space: normal;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  height: 3.2em;
+}
+.card-line {
+  flex-wrap: wrap;
+}
+.detail-note a {
+  display: inline;
+  overflow-wrap: anywhere;
+}
+.detail-note svg {
+  vertical-align: middle;
+}
+.saved-info small {
+  font-size: 12px;
+  color: #9b6638;
+}
+.ideas {
+  width: min(670px, 94vw);
+}
+.ideas .pills {
+  margin: 18px 0;
+}
+.idea {
+  border-top: 1px solid var(--border);
+}
+.idea-head {
+  width: 100%;
+  text-align: left;
+  padding: 14px 0;
+  display: grid;
+  grid-template-columns: 86px 1fr auto 16px;
+  gap: 14px;
+}
+.idea-head img {
+  width: 100%;
+  border-radius: 12px;
+  aspect-ratio: 1.35;
+  object-fit: cover;
+}
+.idea-head small {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  color: #796d65;
+}
+.idea-head b {
+  font-size: 14px;
+  color: var(--red);
+}
+.idea-head[aria-expanded='true'] svg,
+.expanded .all-kinds svg {
+  transform: rotate(180deg);
+}
+.steps {
+  padding: 5px 0 23px;
+  font-size: 14px;
+  line-height: 1.75;
+  color: #514744;
+}
+.steps ol {
+  padding: 14px 18px 14px 34px;
+  background: #fcf7f2;
+  border-radius: 13px;
+  margin: 0 0 12px;
+}
+.steps li + li {
+  margin-top: 6px;
+}
+.steps li::marker,
+.steps a {
+  color: var(--accent);
+}
+.steps p {
+  margin: 4px 0;
+}
+.steps b {
+  white-space: nowrap;
+  font-weight: 500;
+}
+.steps a {
+  font-size: 13px;
+  margin: 6px 0;
+}
+.steps .actions {
+  margin-top: 12px;
+}
+.steps button {
+  font-size: 14px;
+  padding: 0 16px;
+}
+@media (max-width: 1100px) {
+  .top,
+  nav {
+    gap: 14px;
+  }
+  nav {
+    margin-left: 0;
+  }
+  .categories button {
+    font-size: 13px;
+    gap: 4px;
+  }
+}
+@media (max-width: 880px) {
+  .categories {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .categories:not(.expanded) button:nth-child(n + 8):not(.all-kinds) {
+    display: none;
+  }
+  .categories .all-kinds {
+    display: flex;
+  }
+  .categories.expanded .all-kinds {
+    grid-column: 1/-1;
+    height: 24px;
+    background: transparent;
+  }
+}
+@media (max-width: 690px) {
+  .top nav {
+    gap: 0;
+    justify-content: space-between;
+  }
+  .categories {
+    gap: 6px;
+  }
+  .categories button {
+    font-size: 12px;
+    gap: 3px;
+  }
+  .categories svg {
+    width: 14px;
+  }
+  .estimate {
+    top: 8px;
+    left: 8px;
+    font-size: 10px;
+    padding: 3px 5px;
+  }
+  .ideas .pills {
+    gap: 5px;
+  }
+  .ideas .pills button {
+    padding: 0 8px;
+    font-size: 12px;
+  }
+  .idea-head {
+    grid-template-columns: 58px 1fr auto 12px;
+    gap: 7px;
+    font-size: 14px;
+  }
+  .idea-head small,
+  .idea-head b {
+    font-size: 11px;
+  }
+  .steps button {
+    padding: 0 9px;
+    font-size: 13px;
+  }
+  .steps .actions {
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .card-line small {
+    font-size: 10px;
+  }
+}
+@media (max-width: 380px) {
+  .categories button:not(.all-kinds) svg {
+    display: none;
+  }
+  .idea-head {
+    grid-template-columns: 44px 1fr auto 10px;
+  }
+  .ideas .pills button {
+    font-size: 11px;
+    padding: 0 5px;
+  }
+}
+.actual-only {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  margin-bottom: 14px;
+  cursor: pointer;
+}
+.actual-only input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--red);
+}
+footer.wrap {
+  flex-wrap: wrap;
+}
+footer button + button {
+  margin-left: 0;
+}
+@media (max-width: 690px) {
+  footer.wrap {
+    justify-content: center;
+    gap: 12px;
+  }
+  footer.wrap button {
+    margin: 0;
+  }
+  footer.wrap span:nth-child(2) {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+  }
+}

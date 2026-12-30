@@ -1,7 +1,10 @@
 import data from './gifts.json'
+import expanded from './expanded.json'
 
-export type Offer = { name: string; price: number; sku?: string }
+export type Offer = { name: string; price: number; sku?: string; url?: string; reference?: string }
 export type Gift = {
+  kind?: string
+  inspiration?: string
   id: number
   title: string
   category: string
@@ -17,17 +20,47 @@ export type Gift = {
   source: string
   sourceTitle: string
 }
-export const gifts: Gift[] = data
+const original = data.map((g) =>
+  [21, 35].includes(g.id) ? { ...g, category: '鲜花绿植', interests: [...g.interests, '花草园艺'] } : g,
+)
+export const gifts: Gift[] = [...original, ...expanded]
+export const marketCount = gifts.reduce((n, g) => n + (g.kind ? 0 : g.offers.length), 0)
+export const sourceFor = (g: Gift, o: Offer) => o.reference ?? g.source
+export const estimate = (g: Gift) =>
+  g.kind === 'experience' ? '体验预算' : g.kind ? '筹备预算' : '参考价'
+// Mix flowers, keepsakes, outings and goods on the first screen and rotate categories thereafter.
+const featured = [
+  1, 65, 103, 80, 7, 119, 135, 96, 64, 90, 112, 161, 35, 241, 234, 134, 66, 83, 100, 230, 121, 212, 140,
+  207, 86, 91, 114, 101, 77, 92, 74, 85,
+]
 export const categories = [
   '全部',
+  '鲜花绿植',
+  '约会体验',
+  '专属定制',
+  '手作惊喜',
   '数码科技',
+  '美食茶饮',
   '香氛个护',
   '居家生活',
   '时尚配饰',
-  '美食茶饮',
   '运动户外',
   '兴趣玩乐',
+  '萌宠好物',
+  '亲子成长',
+  '文化艺术',
+  '厨房餐具',
 ]
+const byCategory = categories
+  .slice(1)
+  .map((c) => gifts.filter((g) => g.category === c && !featured.includes(g.id)))
+const discovery = [
+  ...featured,
+  ...Array.from({ length: Math.max(...byCategory.map((c) => c.length)) }, (_, i) =>
+    byCategory.flatMap((c) => (c[i] ? [c[i].id] : [])),
+  ).flat(),
+]
+const position = new Map(discovery.map((id, index) => [id, index]))
 export const recipients = ['伴侣', '好友', '家人长辈', '同事同学', '孩子', '自己']
 export const genders = ['女生', '男生']
 export const interests = [
@@ -45,6 +78,11 @@ export const interests = [
   '美食甜点',
   '日常通勤',
   '潮玩收藏',
+  '花草园艺',
+  '约会出游',
+  '宠物陪伴',
+  '亲子探索',
+  '艺术文创',
 ]
 export const styles = ['实用', '浪漫', '有趣', '纪念']
 export const flags = ['香味', '食品', '电子', '尺寸', '易碎', '动手']
@@ -65,6 +103,7 @@ export type Filters = Range & {
   interests: string[]
   style: string
   avoid: string[]
+  marketOnly: boolean
   sort: string
 }
 export const defaults: Filters = {
@@ -77,6 +116,7 @@ export const defaults: Filters = {
   interests: [],
   style: '',
   avoid: [],
+  marketOnly: false,
   sort: '综合推荐',
 }
 export function budgetLabel(r: Range) {
@@ -91,7 +131,7 @@ export const inBudget = (offer: Offer, r: Range) =>
 export const jdSearch = (name: string) =>
   'https://search.jd.com/Search?enc=utf-8&keyword=' + encodeURIComponent(name)
 export const offerUrl = (o: Offer) =>
-  o.sku ? 'https://item.jd.com/' + o.sku + '.html' : jdSearch(o.name)
+  o.url ?? (o.sku ? 'https://item.jd.com/' + o.sku + '.html' : jdSearch(o.name))
 export const taobao = (name: string) => 'https://s.taobao.com/search?q=' + encodeURIComponent(name)
 export const amount = (p: number) => String(Math.round(p * 100) / 100)
 export const price = (offers: Offer[]) => {
@@ -106,7 +146,7 @@ export const toggle = <T>(items: T[], item: T) =>
 const normalize = (s: string) => s.toLowerCase().replace(/\s/g, '')
 function matchingOffers(g: Gift, f: Filters) {
   const keywords = f.q.trim().split(/\s+/).map(normalize)
-  const text = normalize([g.title, g.category, ...g.interests, g.keywords, ...g.styles].join(' '))
+  const text = [g.title, g.category, ...g.interests, g.keywords, ...g.styles].map(normalize).join('|')
   const matches = g.offers.filter((o) =>
     keywords.every((k) => text.includes(k) || normalize(o.name).includes(k)),
   )
@@ -114,6 +154,7 @@ function matchingOffers(g: Gift, f: Filters) {
 }
 export function select(f: Filters, collection = gifts) {
   const results = collection.flatMap((g) => {
+    if (f.marketOnly && g.kind) return []
     if (f.category !== '全部' && g.category !== f.category) return []
     if (f.who && f.who !== '自己' && !g.recipients.includes(f.who)) return []
     if (f.avoid.some((x) => g.flags.includes(x))) return []
@@ -131,7 +172,7 @@ export function select(f: Filters, collection = gifts) {
       ? a.offers[0].price - b.offers[0].price
       : f.sort === '价格从高到低'
         ? b.offers.at(-1)!.price - a.offers.at(-1)!.price
-        : b.score - a.score,
+        : b.score - a.score || (position.get(a.g.id) ?? 999) - (position.get(b.g.id) ?? 999),
   )
 }
 export type Result = ReturnType<typeof select>[number]
@@ -150,12 +191,12 @@ const relationWords = [
   /自己|本人/,
 ]
 const interestWords: Record<string, RegExp> = {
-  摄影记录: /摄影|相机|拍照|拍立得|照片/,
+  摄影记录: /摄影|相机|拍照|拍立得|照片|旅拍/,
   音乐影音: /听歌|音乐|耳机|音[响箱]|追剧|电影|唱歌/,
   美妆香氛: /护肤|化妆|美妆|香水|香氛|香薰|口红/,
   运动健身: /爱运动|运动|打球|跑步|骑行|健身|瑜伽/,
   咖啡茶饮: /咖啡|茶|手冲/,
-  手作拼搭: /画画|积木|搭建|拼装|手工|手作|拼图|乐高/,
+  手作拼搭: /画画|积木|搭建|拼装|手工|手作|拼图|乐高|陶艺|拼豆|编织|钩织|簇绒|diy/i,
   家居布置: /宅家|装饰|家居|绿植|布置|租房/,
   游戏数码: /游戏|数码|键盘|电竞|电脑/,
   穿搭配饰: /穿搭|时尚|饰[物品]|首饰|项链|包包/,
@@ -163,6 +204,11 @@ const interestWords: Record<string, RegExp> = {
   阅读书写: /读书|看书|阅读|钢笔|手账|写字/,
   美食甜点: /美食|吃货|甜[品点食]|零食|巧克力|饼干|蛋糕/,
   日常通勤: /通勤|上班|工作|办公/,
+  花草园艺: /鲜花|花束|送花|花艺|绿植|玫瑰|雏菊|满天星|向日葵|康乃馨|百合|绣球|郁金香|洋桔梗|蝴蝶兰/,
+  约会出游: /约会|体验|双人|陶艺|脱口秀|卡丁车|温泉|水族馆|天文馆|攀岩|演出/,
+  宠物陪伴: /萌宠|宠物|猫|狗|毛孩子/,
+  亲子探索: /亲子|宝宝|绘本|科学实验/,
+  艺术文创: /国风|非遗|文创|博物馆|国潮|掐丝|苏绣|书法/,
   潮玩收藏: /公仔|收藏|玩偶|娃娃|潮玩/,
 }
 // Local rules are deliberately small. Parsed preferences are always editable.
@@ -225,12 +271,23 @@ export function parseWish(text: string): Partial<Filters> {
     out.min = from ? Number(single[0]) : 0
     out.max = from ? null : Number(single[0])
   }
+  if (/不花钱|零预算|零元/.test(positive)) {
+    out.min = 0
+    out.max = 0
+  }
   const selected = interests.filter((k) => interestWords[k].test(positive))
   if (selected.length) out.interests = selected
+  const specific = positive.match(
+    /红玫瑰|香槟玫瑰|永生花|玫瑰|康乃馨|郁金香|向日葵|满天星|绣球|洋桔梗|雏菊|百合|蝴蝶兰|花束|花艺|陶艺|银戒|卡丁车|音乐会|攀岩|脱口秀|烘焙|调香|漆扇|掐丝|簇绒|天文馆|水族馆|海洋馆|温泉|旅拍|照片书|拼豆|刮刮卡|猫爬架|猫抓板|冰箱贴|星空图|扭蛋机|冲牙器|运动相机|咖啡机|无人机|吉他|绘本|显微镜|望远镜|盲盒|乐高|毛绒包挂|牙刷|磨豆机|电动剃须刀/,
+  )
   const product = positive.match(
     /拍立得|相机|香水|积木|杯子|投影仪|手表|耳机|蓝牙音箱|音箱|键盘|围巾|咖啡|茶叶|巧克力|口红|剃须刀|手链|羽毛球|瑜伽垫|背包|钢笔|项链|蛋糕|拼图|护手霜|鲜花|手账/,
   )
   if (product && /想[找买要送]|要买|找一|推荐|只要|只看|买一|送一/.test(positive)) out.q = product[0]
+  if (specific) out.q = specific[0] === '乐高' ? '积木' : specific[0]
+  else if (/送花|想买花|想要花|订花|想送一束花/.test(positive)) out.q = '送花'
+  else if (!out.q && /定制|手作体验|约会体验|双人体验/.test(positive))
+    out.category = positive.includes('定制') ? '专属定制' : '约会体验'
   const style = styles.find((s) => positive.includes(s))
   if (style) out.style = style
   return out
