@@ -48,10 +48,11 @@ export const asText = (items: Choice[]) =>
         ' · ' +
         offer.name +
         ' · ' +
-        estimate(g) +
+        estimate(g, offer) +
         ' ¥' +
         offer.price +
         '\n' +
+        (g.game ? [g.game.platform, g.game.genre, ...g.game.modes].join(' · ') + '\n' : '') +
         g.reason +
         '\n' +
         offerUrl(offer) +
@@ -59,7 +60,7 @@ export const asText = (items: Choice[]) =>
         g.tip +
         (g.kind === 'experience' ? '\n体验参考 ' + g.source : ''),
     ),
-    '商品为京东参考价，筹备与体验费用为估算，请向商家确认。',
+    '商品与游戏为采集时参考价，港服金额已折算为人民币，筹备与体验费用为估算。请在购买前确认。',
   ].join('\n\n')
 export function toCSV(items: Choice[]) {
   const rows = [
@@ -80,12 +81,17 @@ export function toCSV(items: Choice[]) {
       '留意事项',
       '示意图',
       '延伸阅读',
+      '游戏平台',
+      '玩法',
+      '系统',
+      'Steam 原价（元）',
+      '港服原价（港元）',
     ],
     ...items.map(({ g, offer }) => [
       g.title,
       g.category,
       offer.name,
-      estimate(g),
+      estimate(g, offer),
       offer.price,
       g.reason,
       g.tip,
@@ -98,6 +104,11 @@ export function toCSV(items: Choice[]) {
       g.flags.join('、'),
       'https://danmily.github.io/select-gifts/images/' + g.id + '.webp',
       g.inspiration ?? '',
+      g.game?.platform ?? '',
+      g.game?.modes.join('、') ?? '',
+      g.game?.systems?.join('、') ?? '',
+      offer.regular ?? '',
+      offer.hkd ?? '',
     ]),
   ]
   return rows

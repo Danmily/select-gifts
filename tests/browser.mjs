@@ -55,7 +55,7 @@ try {
     await press('全部预算')
     await page.getByLabel('只看有商品参考价的礼物').check()
     await page.keyboard.press('Escape')
-    assert.match(await one('.section-name').innerText(), /214/)
+    assert.match(await one('.section-name').innerText(), /291/)
     await press('清空筛选')
     await press('帮我选礼物')
     await shot('guide')
@@ -114,6 +114,31 @@ try {
     await press('组合加入清单')
     assert.equal(await page.locator('.saved-row').count(), 2)
     await press('发现礼物')
+    await press('游戏精选')
+    await press('Steam')
+    assert.equal(await page.locator('.card').count(), 16)
+    await press('同屏双人')
+    await shot('games')
+    await page.locator('.card .show').filter({ hasText: '双人成行' }).first().click()
+    assert.match(
+      await one('dialog .primary').getAttribute('href'),
+      /store.steampowered.com\/app\/1426210/,
+    )
+    await shot('steam')
+    await press('加入清单')
+    await page.keyboard.press('Escape')
+    await press('同屏双人')
+    await press('Switch 2')
+    assert.equal(await page.locator('.card').count(), 2)
+    await press('Switch')
+    await press('只看实体卡')
+    await page.locator('.card .show').filter({ hasText: '赛车' }).first().click()
+    assert.match(await one('dialog .primary').getAttribute('href'), /item.jd.com/)
+    await one('dialog .more').click()
+    await page.locator('.variants button').filter({ hasText: '港服' }).first().click()
+    assert.match(await one('dialog .primary').getAttribute('href'), /ec.nintendo.com/)
+    await shot('switch')
+    await page.keyboard.press('Escape')
     await press('鲜花绿植')
     assert.ok((await page.locator('.card').count()) >= 16)
     if (width < 880) await press('更多分类')
@@ -129,7 +154,14 @@ try {
     const mixed = page.waitForEvent('download')
     await press('导出 CSV')
     const costs = await fs.readFile(await (await mixed).path(), 'utf8')
-    for (const keyword of ['体验预算', '筹备预算', '参考价', 'uri.amap.com'])
+    for (const keyword of [
+      '体验预算',
+      '筹备预算',
+      '参考价',
+      'uri.amap.com',
+      'store.steampowered.com',
+      '同屏双人',
+    ])
       assert.ok(costs.includes(keyword))
     await press('发现礼物')
     await press('数码科技')
@@ -161,7 +193,7 @@ try {
     assert.match(await one('.applied').innerText(), /1,000/)
     await press('发现礼物')
     while (await page.locator('.load').count()) await one('.load').click()
-    assert.equal(await page.locator('.card').count(), 255)
+    assert.equal(await page.locator('.card').count(), 335)
     await page.evaluate(() =>
       Promise.all(
         [...document.images].map((i) => {
@@ -173,8 +205,8 @@ try {
     const library = page.waitForEvent('download')
     await press('导出全部礼物')
     const all = await fs.readFile(await (await library).path(), 'utf8')
-    assert.equal(all.trim().split('\r\n').length, 903)
-    assert.match(all, /images\/255.webp/)
+    assert.equal(all.trim().split('\r\n').length, 1139)
+    assert.match(all, /images\/335.webp/)
     await page.close()
     console.log(width + 'px passed: ' + file)
   }

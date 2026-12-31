@@ -29,18 +29,25 @@ test('所有礼物有图、理由、提示、来源与按价格排序的型号',
     assert.ok(g.interests.every((x) => interests.includes(x)))
     assert.ok(g.sourceTitle.trim())
     assert.equal(new URL(g.source).protocol, 'https:')
-    if (!g.kind) assert.match(g.source, /^https:\/\/dir\.jd\.com\/guide\//)
+    if (!g.kind && !g.game) assert.match(g.source, /^https:\/\/dir\.jd\.com\/guide\//)
     if (g.inspiration) assert.equal(new URL(g.inspiration).protocol, 'https:')
     assert.ok(g.offers.length >= (g.kind || g.id <= 63 ? 2 : 1))
     assert.equal(new Set(g.offers.map((o) => o.sku || o.name)).size, g.offers.length)
     g.offers.forEach((o, i) => {
       assert.ok(o.name && o.price > 0)
       if (i) assert.ok(g.offers[i - 1].price <= o.price)
-      if (g.kind === 'experience') {
+      if (g.game && !o.sku) {
+        const steam = g.game.platform === 'Steam'
+        assert.equal(new URL(offerUrl(o)).hostname, steam ? 'store.steampowered.com' : 'ec.nintendo.com')
+        assert.equal(offerUrl(o), g.source)
+        if (steam) assert.ok(o.regular && o.regular >= o.price)
+        else assert.equal(o.price, Math.round(o.hkd! * 0.85445 * 100) / 100)
+      } else if (g.kind === 'experience') {
         assert.equal(new URL(offerUrl(o)).hostname, 'uri.amap.com')
         assert.ok(new URL(offerUrl(o)).searchParams.get('keyword'))
       } else assert.match(offerUrl(o), /^https:\/\/(item|search)\.jd\.com\//)
-      if (!g.kind) assert.match(sourceFor(g, o), /^https:\/\/dir\.jd\.com\/guide\//)
+      if (!g.kind && (!g.game || o.sku))
+        assert.match(sourceFor(g, o), /^https:\/\/dir\.jd\.com\/guide\//)
     })
   }
 })
@@ -106,7 +113,7 @@ test('推荐优先匹配兴趣，低预算无匹配时仍不超支', () => {
 test('导出使用收藏时的具体型号、商品链接，丢弃不存在的记录', () => {
   const records = choices([
     { id: 1, index: 1 },
-    { id: 321, index: 0 },
+    { id: 99999, index: 0 },
     { id: 1, index: -1 },
   ])
   assert.equal(records.length, 1)
@@ -144,4 +151,58 @@ test('花材、预约、手作和宠物能按场景找到，保留价格类型�
       (x) => !x.g.flags.includes('香味'),
     ),
   )
+})
+
+test('游戏按平台和玩法筛选，实体卡与港服数字版分开', () => {
+  const game = { ...defaults, category: '游戏精选' }
+  assert.equal(select(game).length, 32)
+  for (const [platform, n] of [
+    ['Steam', 16],
+    ['Switch', 14],
+    ['Switch 2', 2],
+  ] as const) {
+    const results = select({ ...game, platform })
+    assert.equal(results.length, n)
+    assert.ok(results.every((x) => x.g.game?.platform === platform))
+  }
+  const cards = select({ ...game, boxed: true })
+  assert.equal(cards.length, 11)
+  assert.ok(cards.every((x) => x.offers.every((o) => o.sku)))
+  assert.ok(select({ ...game, mode: '同屏双人' }).every((x) => x.g.game?.modes.includes('同屏双人')))
+  assert.ok(!select({ ...game, mode: '同屏双人' }).some((x) => x.g.id === 283))
+  assert.equal(
+    select({ ...game, platform: 'Switch', q: '马力欧赛车', boxed: true, min: 280, max: 282 }).length,
+    0,
+  )
+  assert.equal(select({ ...game, platform: 'Switch', q: '马力欧赛车', min: 280, max: 282 }).length, 1)
+})
+test('助手区分游戏、主机型号、外设和自驾，数字 2 不会混进预算', () => {
+  const wish = parseWish('送男朋友，100元以内的Steam双人游戏')
+  assert.equal(wish.platform, 'Steam')
+  assert.equal(wish.mode, '同屏双人')
+  const offers = select({ ...defaults, ...wish })
+  assert.ok(
+    offers.length && offers.every((x) => x.g.game?.platform === 'Steam' && x.offers[0].price <= 100),
+  )
+  const ns = parseWish('Switch 2 500元以内')
+  assert.equal(ns.max, 500)
+  assert.equal(ns.platform, 'Switch 2')
+  assert.ok(select({ ...defaults, ...parseWish('想给朋友买Switch手柄') }).some((x) => x.g.id === 290))
+  assert.equal(parseWish('喜欢开车自驾').category, '汽车出行')
+})
+
+test('平台搜索支持中英文连写和 NS 简写，普通预算不被当成机型', () => {
+  for (const q of ['Steam游戏', 'steam双人游戏', 'Switch 2游戏', 'NS2', 'NS 游戏']) {
+    const result = select({ ...defaults, q })
+    assert.ok(result.length, q)
+    assert.ok(
+      result.every(
+        (x) =>
+          x.g.game?.platform === (q.includes('2') ? 'Switch 2' : /^steam/i.test(q) ? 'Steam' : 'Switch'),
+      ),
+      q,
+    )
+  }
+  assert.equal(parseWish('Switch 200元以内').max, 200)
+  assert.equal(parseWish('Switch 200元以内').platform, 'Switch')
 })

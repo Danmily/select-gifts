@@ -1,0 +1,3854 @@
+[
+  {
+    "id": 256,
+    "title": "双人成行",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣",
+      "浪漫"
+    ],
+    "reason": "给喜欢一起过关的两个人，一人负责开路，一人负责接应，玩完还有共同的笑点",
+    "tip": "必须两人玩。在线可先了解好友通行证，核对 EA 账号要求。",
+    "keywords": "It Takes Two 双人合作 情侣 分屏 PC 电脑 数字游戏 本地双人 双人同屏 异地 线上",
+    "offers": [
+      {
+        "name": "Steam · 双人成行",
+        "price": 39.6,
+        "regular": 198.0,
+        "url": "https://store.steampowered.com/app/1426210/?l=schinese"
+      }
+    ],
+    "game": {
+      "platform": "Steam",
+      "modes": [
+        "同屏双人",
+        "在线联机"
+      ],
+      "genre": "双人解谜",
+      "systems": [
+        "Windows"
+      ]
+    },
+    "source": "https://store.steampowered.com/app/1426210/?l=schinese",
+    "sourceTitle": "Steam · 双人成行"
+  },
+  {
+    "id": 257,
+    "title": "星露谷物语",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣",
+      "浪漫"
+    ],
+    "reason": "爱收集、种菜或钓鱼的人可以慢慢照料自己的农场，也能邀你来做邻居",
+    "tip": "先商量一起开新农场还是各自慢慢玩，核对联机版本。",
+    "keywords": "Stardew Valley 种田 农场 慢生活 PC 电脑 数字游戏 本地双人 双人同屏 异地 线上",
+    "offers": [
+      {
+        "name": "Steam · Stardew Valley",
+        "price": 28.8,
+        "regular": 48.0,
+        "url": "https://store.steampowered.com/app/413150/?l=schinese"
+      }
+    ],
+    "game": {
+      "platform": "Steam",
+      "modes": [
+        "单人",
+        "同屏双人",
+        "在线联机"
+      ],
+      "genre": "经营种田",
+      "systems": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ]
+    },
+    "source": "https://store.steampowered.com/app/413150/?l=schinese",
+    "sourceTitle": "Steam · Stardew Valley"
+  },
+  {
+    "id": 258,
+    "title": "胡闹厨房 2",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "给爱热闹的朋友准备一场厨房接力，生日当天从分配谁洗盘子开始",
+    "tip": "核对是第二代还是合集，确认同玩的人买的是同一版本。",
+    "keywords": "Overcooked 2 分手厨房 煮糊了 PC 电脑 数字游戏 本地双人 双人同屏 异地 线上",
+    "offers": [
+      {
+        "name": "Steam · Overcooked! 2",
+        "price": 24.5,
+        "regular": 98.0,
+        "url": "https://store.steampowered.com/app/728880/?l=schinese"
+      }
+    ],
+    "game": {
+      "platform": "Steam",
+      "modes": [
+        "单人",
+        "同屏双人",
+        "在线联机",
+        "多人聚会"
+      ],
+      "genre": "厨房派对",
+      "systems": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ]
+    },
+    "source": "https://store.steampowered.com/app/728880/?l=schinese",
+    "sourceTitle": "Steam · Overcooked! 2"
+  },
+  {
+    "id": 259,
+    "title": "双影奇境",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣",
+      "浪漫"
+    ],
+    "reason": "一个人喜欢魔法，一个人偏爱科幻，正好在两个世界里轮流带队",
+    "tip": "需要两人合作，可先查好友通行证与跨平台联机条件。",
+    "keywords": "Split Fiction 双人合作 分屏 好友通行证 PC 电脑 数字游戏 本地双人 双人同屏 异地 线上",
+    "offers": [
+      {
+        "name": "Steam · 双影奇境",
+        "price": 118.8,
+        "regular": 198.0,
+        "url": "https://store.steampowered.com/app/2001120/?l=schinese"
+      }
+    ],
+    "game": {
+      "platform": "Steam",
+      "modes": [
+        "同屏双人",
+        "在线联机"
+      ],
+      "genre": "合作冒险",
+      "systems": [
+        "Windows"
+      ]
+    },
+    "source": "https://store.steampowered.com/app/2001120/?l=schinese",
+    "sourceTitle": "Steam · 双影奇境"
+  },
+  {
+    "id": 260,
+    "title": "传送门 2",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "把一道空间谜题变成两个人的默契测试，特别适合喜欢推理的搭子",
+    "tip": "有独立的合作关卡，同屏先确认控制器和输入设置。",
+    "keywords": "Portal 2 传送门2 双人 解谜 PC 电脑 数字游戏 本地双人 双人同屏 异地 线上",
+    "offers": [
+      {
+        "name": "Steam · Portal 2",
+        "price": 7.0,
+        "regular": 35.0,
+        "url": "https://store.steampowered.com/app/620/?l=schinese"
+      }
+    ],
+    "game": {
+      "platform": "Steam",
+      "modes": [
+        "单人",
+        "同屏双人",
+        "在线联机"
+      ],
+      "genre": "空间解谜",
+      "systems": [
+        "Windows",
+        "Linux"
+      ]
+    },
+    "source": "https://store.steampowered.com/app/620/?l=schinese",
+    "sourceTitle": "Steam · Portal 2"
+  },
+  {
+    "id": 261,
+    "title": "胡闹搬家",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "连搬一张沙发都需要配合，送给爱在客厅开游戏趴的朋友很合适",
+    "tip": "异地玩可先试 Steam 远程同乐，区别于原生在线合作。",
+    "keywords": "Moving Out 搬家模拟器 沙发 PC 电脑 数字游戏 本地双人 双人同屏",
+    "offers": [
+      {
+        "name": "Steam · Moving Out",
+        "price": 9.8,
+        "regular": 98.0,
+        "url": "https://store.steampowered.com/app/996770/?l=schinese"
+      }
+    ],
+    "game": {
+      "platform": "Steam",
+      "modes": [
+        "单人",
+        "同屏双人",
+        "多人聚会"
+      ],
+      "genre": "搬家派对",
+      "systems": [
+        "Windows"
+      ]
+    },
+    "source": "https://store.steampowered.com/app/996770/?l=schinese",
+    "sourceTitle": "Steam · Moving Out"
+  },
+  {
+    "id": 262,
+    "title": "人类一败涂地",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "手忙脚乱爬上高台的过程比通关更好笑，适合喜欢一起录搞笑片段的人",
+    "tip": "同屏和网络房间人数不同，先核对参与人数。",
+    "keywords": "Human Fall Flat 沙雕 物理 派对 PC 电脑 数字游戏 本地双人 双人同屏 异地 线上",
+    "offers": [
+      {
+        "name": "Steam · 人类一败涂地 / Human Fall Flat",
+        "price": 17.4,
+        "regular": 58.0,
+        "url": "https://store.steampowered.com/app/477160/?l=schinese"
+      }
+    ],
+    "game": {
+      "platform": "Steam",
+      "modes": [
+        "单人",
+        "同屏双人",
+        "在线联机",
+        "多人聚会"
+      ],
+      "genre": "物理解谜",
+      "systems": [
+        "Windows",
+        "macOS"
+      ]
+    },
+    "source": "https://store.steampowered.com/app/477160/?l=schinese",
+    "sourceTitle": "Steam · 人类一败涂地 / Human Fall Flat"
+  },
+  {
+    "id": 263,
+    "title": "空洞骑士",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "喜欢自己画地图、探索隐藏道路的人，能在地下王国里待上很多个晚上",
+    "tip": "战斗有挑战，最好先确认对方喜欢反复练习的过程。",
+    "keywords": "Hollow Knight 银河恶魔城 类银河战士 PC 电脑 数字游戏",
+    "offers": [
+      {
+        "name": "Steam · Hollow Knight",
+        "price": 29.0,
+        "regular": 58.0,
+        "url": "https://store.steampowered.com/app/367520/?l=schinese"
+      }
+    ],
+    "game": {
+      "platform": "Steam",
+      "modes": [
+        "单人"
+      ],
+      "genre": "动作探索",
+      "systems": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ]
+    },
+    "source": "https://store.steampowered.com/app/367520/?l=schinese",
+    "sourceTitle": "Steam · Hollow Knight"
+  },
+  {
+    "id": 264,
+    "title": "异星工厂",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "喜欢优化流程的朋友，会乐意为一条更顺畅的生产线再改一次布局",
+    "tip": "先看是否已有本体，别把扩展内容当成独立游戏。",
+    "keywords": "Factorio 流水线 自动化 建造 PC 电脑 数字游戏 异地 线上",
+    "offers": [
+      {
+        "name": "Steam · Factorio",
+        "price": 130.0,
+        "regular": 130.0,
+        "url": "https://store.steampowered.com/app/427520/?l=schinese"
+      }
+    ],
+    "game": {
+      "platform": "Steam",
+      "modes": [
+        "单人",
+        "在线联机"
+      ],
+      "genre": "自动化建造",
+      "systems": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ]
+    },
+    "source": "https://store.steampowered.com/app/427520/?l=schinese",
+    "sourceTitle": "Steam · Factorio"
+  },
+  {
+    "id": 265,
+    "title": "灵魂摆渡人",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣",
+      "浪漫"
+    ],
+    "reason": "给喜欢慢故事的人一艘可以布置的船，做饭、种植和陪伴都是旅程的一部分",
+    "tip": "故事涉及离别，先考虑对方当下心情。合作以本地同屏为主。",
+    "keywords": "Spiritfarer Farewell Edition 告别版 治愈 PC 电脑 数字游戏 本地双人 双人同屏",
+    "offers": [
+      {
+        "name": "Steam · 《Spiritfarer®》Farewell版",
+        "price": 10.9,
+        "regular": 109.0,
+        "url": "https://store.steampowered.com/app/972660/?l=schinese"
+      }
+    ],
+    "game": {
+      "platform": "Steam",
+      "modes": [
+        "单人",
+        "同屏双人"
+      ],
+      "genre": "叙事经营",
+      "systems": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ]
+    },
+    "source": "https://store.steampowered.com/app/972660/?l=schinese",
+    "sourceTitle": "Steam · 《Spiritfarer®》Farewell版"
+  },
+  {
+    "id": 266,
+    "title": "死亡细胞",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "一局换一套武器组合，适合享受短局挑战和操作成长的人",
+    "tip": "先对照游戏库，区分基础版和追加内容合集。",
+    "keywords": "Dead Cells 肉鸽 Roguelite PC 电脑 数字游戏",
+    "offers": [
+      {
+        "name": "Steam · Dead Cells",
+        "price": 40.0,
+        "regular": 80.0,
+        "url": "https://store.steampowered.com/app/588650/?l=schinese"
+      }
+    ],
+    "game": {
+      "platform": "Steam",
+      "modes": [
+        "单人"
+      ],
+      "genre": "动作闯关",
+      "systems": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ]
+    },
+    "source": "https://store.steampowered.com/app/588650/?l=schinese",
+    "sourceTitle": "Steam · Dead Cells"
+  },
+  {
+    "id": 267,
+    "title": "冲就完事模拟器",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "看着庭院一点点洗干净，给工作忙又想放空的人一个轻松目标",
+    "tip": "联机前核对平台和房间模式，先从一个小院子开始。",
+    "keywords": "PowerWash Simulator 高压水枪 清洗 解压 PC 电脑 数字游戏 异地 线上",
+    "offers": [
+      {
+        "name": "Steam · 冲就完事模拟器",
+        "price": 35.2,
+        "regular": 88.0,
+        "url": "https://store.steampowered.com/app/1290000/?l=schinese"
+      }
+    ],
+    "game": {
+      "platform": "Steam",
+      "modes": [
+        "单人",
+        "在线联机"
+      ],
+      "genre": "休闲解压",
+      "systems": [
+        "Windows"
+      ]
+    },
+    "source": "https://store.steampowered.com/app/1290000/?l=schinese",
+    "sourceTitle": "Steam · 冲就完事模拟器"
+  },
+  {
+    "id": 268,
+    "title": "杀戮尖塔",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "爱研究牌组搭配的人，每次选牌都能试出不同的通关路线",
+    "tip": "这是第一代单人作品，留意对方愿望单上的代数。",
+    "keywords": "Slay the Spire 卡组 卡牌 肉鸽 PC 电脑 数字游戏",
+    "offers": [
+      {
+        "name": "Steam · Slay the Spire",
+        "price": 22.0,
+        "regular": 88.0,
+        "url": "https://store.steampowered.com/app/646570/?l=schinese"
+      }
+    ],
+    "game": {
+      "platform": "Steam",
+      "modes": [
+        "单人"
+      ],
+      "genre": "卡牌策略",
+      "systems": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ]
+    },
+    "source": "https://store.steampowered.com/app/646570/?l=schinese",
+    "sourceTitle": "Steam · Slay the Spire"
+  },
+  {
+    "id": 269,
+    "title": "饥荒联机版",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "让爱分工合作的朋友各管一件事，在同一个营地一起过冬",
+    "tip": "确认选的是联机版，先和朋友约好开服时间。",
+    "keywords": "Don't Starve Together 生存 建家 PC 电脑 数字游戏 异地 线上",
+    "offers": [
+      {
+        "name": "Steam · 饥荒联机版",
+        "price": 12.0,
+        "regular": 24.0,
+        "url": "https://store.steampowered.com/app/322330/?l=schinese"
+      }
+    ],
+    "game": {
+      "platform": "Steam",
+      "modes": [
+        "单人",
+        "在线联机",
+        "多人聚会"
+      ],
+      "genre": "联机生存",
+      "systems": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ]
+    },
+    "source": "https://store.steampowered.com/app/322330/?l=schinese",
+    "sourceTitle": "Steam · 饥荒联机版"
+  },
+  {
+    "id": 270,
+    "title": "短途徒步旅行",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "给喜欢散步的人一次不用赶路的小假期，爬到山顶也可以随时绕路看海",
+    "tip": "适合喜欢短篇体验的人，先核对商店支持的语言。",
+    "keywords": "A Short Hike 短途远足 爬山 治愈 PC 电脑 数字游戏",
+    "offers": [
+      {
+        "name": "Steam · A Short Hike",
+        "price": 17.6,
+        "regular": 32.0,
+        "url": "https://store.steampowered.com/app/1055540/?l=schinese"
+      }
+    ],
+    "game": {
+      "platform": "Steam",
+      "modes": [
+        "单人"
+      ],
+      "genre": "轻松探索",
+      "systems": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ]
+    },
+    "source": "https://store.steampowered.com/app/1055540/?l=schinese",
+    "sourceTitle": "Steam · A Short Hike"
+  },
+  {
+    "id": 271,
+    "title": "拉力赛艺术",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "送给爱赛车又喜欢看风景的人，周末可以在山路上练一条漂亮的弧线",
+    "tip": "偏单人计时体验，别把成绩榜当作同屏对战。",
+    "keywords": "art of rally 赛车 漂移 竞速 PC 电脑 数字游戏",
+    "offers": [
+      {
+        "name": "Steam · art of rally",
+        "price": 46.5,
+        "regular": 93.0,
+        "url": "https://store.steampowered.com/app/550320/?l=schinese"
+      }
+    ],
+    "game": {
+      "platform": "Steam",
+      "modes": [
+        "单人"
+      ],
+      "genre": "拉力竞速",
+      "systems": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ]
+    },
+    "source": "https://store.steampowered.com/app/550320/?l=schinese",
+    "sourceTitle": "Steam · art of rally"
+  },
+  {
+    "id": 272,
+    "title": "马力欧赛车 8 豪华版",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "亲子探索"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "一局只跑几圈，聚会时连第一次拿手柄的朋友也能轮流加入",
+    "tip": "核对是初代豪华版，额外赛道内容另查。多人同屏要准备足够手柄。",
+    "keywords": "马里奥赛车8 马车8 Mario Kart 8 Deluxe 赛车 竞速 任天堂 Nintendo NS 卡带 本地双人 双人同屏 异地 线上",
+    "offers": [
+      {
+        "name": "任天堂 马里奥赛车8豪华版（NS1卡带）",
+        "price": 259,
+        "sku": "25724104338",
+        "reference": "https://dir.jd.com/guide/jd-geo-guide-ma-li-ao-sai-che-v1"
+      },
+      {
+        "name": "Switch 港服下载版 · HK$329",
+        "hkd": 329,
+        "price": 281.11,
+        "url": "https://ec.nintendo.com/HK/zh/titles/70010000009373"
+      },
+      {
+        "name": "任天堂 马里奥赛车8豪华版 港版",
+        "price": 289,
+        "sku": "100190001465",
+        "reference": "https://dir.jd.com/guide/jd-geo-guide-ma-li-ao-sai-che-v1"
+      },
+      {
+        "name": "Nintendo Switch 马里奥赛车8豪华版（海外版中文）",
+        "price": 295,
+        "sku": "10049690046958",
+        "reference": "https://dir.jd.com/guide/jd-geo-guide-ma-li-ao-sai-che-v1"
+      }
+    ],
+    "game": {
+      "platform": "Switch",
+      "modes": [
+        "单人",
+        "同屏双人",
+        "在线联机",
+        "多人聚会"
+      ],
+      "genre": "派对竞速"
+    },
+    "source": "https://ec.nintendo.com/HK/zh/titles/70010000009373",
+    "sourceTitle": "任天堂香港 · 马力欧赛车 8 豪华版"
+  },
+  {
+    "id": 273,
+    "title": "塞尔达传说 王国之泪",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "喜欢搭东西和试奇怪办法的人，能把探险玩成自己的发明展",
+    "tip": "确认愿望单写的是王国之泪，别买成前作或升级包。",
+    "keywords": "Zelda Tears of the Kingdom 塞尔达 林克 开放世界 任天堂 Nintendo NS 卡带",
+    "offers": [
+      {
+        "name": "任天堂 塞尔达传说 王国之泪 港版中文",
+        "price": 319,
+        "sku": "100249317948",
+        "reference": "https://dir.jd.com/guide/jd-geo-guide-switch-sai-er-da-chuan-shuo-you-xi-ka-dai-v1"
+      },
+      {
+        "name": "Switch 港服下载版 · HK$399",
+        "hkd": 399,
+        "price": 340.93,
+        "url": "https://ec.nintendo.com/HK/zh/titles/70010000063717"
+      }
+    ],
+    "game": {
+      "platform": "Switch",
+      "modes": [
+        "单人"
+      ],
+      "genre": "开放世界"
+    },
+    "source": "https://ec.nintendo.com/HK/zh/titles/70010000063717",
+    "sourceTitle": "任天堂香港 · 塞尔达传说 王国之泪"
+  },
+  {
+    "id": 274,
+    "title": "集合啦！动物森友会",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "亲子探索"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣",
+      "浪漫"
+    ],
+    "reason": "喜欢布置房间和收集家具的人，可以慢慢把小岛变成想住的地方",
+    "tip": "一台主机共享一座岛，合用主机的家庭先问清现有岛屿安排。",
+    "keywords": "动森 动物之森 Animal Crossing 小岛 种田 任天堂 Nintendo NS 卡带 本地双人 双人同屏 异地 线上",
+    "offers": [
+      {
+        "name": "Switch 港服下载版 · HK$329",
+        "hkd": 329,
+        "price": 281.11,
+        "url": "https://ec.nintendo.com/HK/zh/titles/70010000027622"
+      }
+    ],
+    "game": {
+      "platform": "Switch",
+      "modes": [
+        "单人",
+        "同屏双人",
+        "在线联机"
+      ],
+      "genre": "小岛生活"
+    },
+    "source": "https://ec.nintendo.com/HK/zh/titles/70010000027622",
+    "sourceTitle": "任天堂香港 · 集合啦！动物森友会"
+  },
+  {
+    "id": 275,
+    "title": "超级马力欧兄弟 惊奇",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "亲子探索"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "全家一边猜下一朵花会变出什么，一边在同一个画面里往前跑",
+    "tip": "先区分原版和新机型扩展版，确认手柄数量。",
+    "keywords": "超级马里奥兄弟 惊奇 Mario Wonder 横版 任天堂 Nintendo NS 卡带 本地双人 双人同屏",
+    "offers": [
+      {
+        "name": "Switch 港服下载版 · HK$329",
+        "hkd": 329,
+        "price": 281.11,
+        "url": "https://ec.nintendo.com/HK/zh/titles/70010000068691"
+      }
+    ],
+    "game": {
+      "platform": "Switch",
+      "modes": [
+        "单人",
+        "同屏双人",
+        "多人聚会"
+      ],
+      "genre": "横版闯关"
+    },
+    "source": "https://ec.nintendo.com/HK/zh/titles/70010000068691",
+    "sourceTitle": "任天堂香港 · 超级马力欧兄弟 惊奇"
+  },
+  {
+    "id": 276,
+    "title": "星之卡比 探索发现",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "亲子探索"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "一位探索废墟，一位在旁边帮忙，适合想陪新手一起玩的人",
+    "tip": "双人玩法需推进开头流程，两个角色的操作并不相同。",
+    "keywords": "Kirby 卡比 探索發現 双人冒险 任天堂 Nintendo NS 卡带 本地双人 双人同屏",
+    "offers": [
+      {
+        "name": "Nintendo Switch 星之卡比 探索发现",
+        "price": 227.55,
+        "sku": "10134676372644",
+        "reference": "https://dir.jd.com/guide/jd-geo-guide-switch-you-xi-ka-xing-zhi-ka-bi-v1"
+      },
+      {
+        "name": "任天堂 星之卡比 探索发现（日版）",
+        "price": 279,
+        "sku": "100034125397",
+        "reference": "https://dir.jd.com/guide/jd-geo-guide-switch-you-xi-ka-xing-zhi-ka-bi-v1"
+      },
+      {
+        "name": "Switch 港服下载版 · HK$329",
+        "hkd": 329,
+        "price": 281.11,
+        "url": "https://ec.nintendo.com/HK/zh/titles/70010000046408"
+      }
+    ],
+    "game": {
+      "platform": "Switch",
+      "modes": [
+        "单人",
+        "同屏双人"
+      ],
+      "genre": "双人探索"
+    },
+    "source": "https://ec.nintendo.com/HK/zh/titles/70010000046408",
+    "sourceTitle": "任天堂香港 · 星之卡比 探索发现"
+  },
+  {
+    "id": 277,
+    "title": "超级马力欧派对 空前盛会",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "运动健身",
+      "亲子探索"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "把生日聚会变成掷骰子和小游戏比赛，输赢之外还有很多反转",
+    "tip": "部分体感小游戏需要独立 Joy-Con，先按人数核对手柄。",
+    "keywords": "马里奥派对 Mario Party 聚会 超级马里奥 任天堂 Nintendo NS 卡带 本地双人 双人同屏 异地 线上",
+    "offers": [
+      {
+        "name": "马里奥派对 空前盛会",
+        "price": 275,
+        "sku": "10107071423145",
+        "reference": "https://dir.jd.com/guide/jd-geo-guide-switch-you-xi-ka-dai-v1"
+      },
+      {
+        "name": "Switch 港服下载版 · HK$329",
+        "hkd": 329,
+        "price": 281.11,
+        "url": "https://ec.nintendo.com/HK/zh/titles/70010000084611"
+      }
+    ],
+    "game": {
+      "platform": "Switch",
+      "modes": [
+        "单人",
+        "同屏双人",
+        "在线联机",
+        "多人聚会",
+        "体感运动"
+      ],
+      "genre": "多人派对"
+    },
+    "source": "https://ec.nintendo.com/HK/zh/titles/70010000084611",
+    "sourceTitle": "任天堂香港 · 超级马力欧派对 空前盛会"
+  },
+  {
+    "id": 278,
+    "title": "Nintendo Switch 运动",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "运动健身",
+      "亲子探索"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "喜欢动一动的家人可以在客厅挥拍，选几轮短赛就能办家庭运动会",
+    "tip": "部分玩法使用腿部绑带，下载版不含配件，确认手柄和活动空间。",
+    "keywords": "Switch Sports 运动会 体育 羽毛球 任天堂 Nintendo NS 卡带 本地双人 双人同屏 异地 线上",
+    "offers": [
+      {
+        "name": "Switch 港服下载版 · HK$219",
+        "hkd": 219,
+        "price": 187.12,
+        "url": "https://ec.nintendo.com/HK/zh/titles/70010000049934"
+      },
+      {
+        "name": "任天堂 Switch Sports 运动体感套件（日版）",
+        "price": 219,
+        "sku": "100034125395",
+        "reference": "https://dir.jd.com/guide/jd-geo-guide-switch-ti-gan-you-xi-v1"
+      },
+      {
+        "name": "任天堂 Switch Sports 体感运动卡带（海外版带绑腿）",
+        "price": 229,
+        "sku": "56039641047",
+        "reference": "https://dir.jd.com/guide/jd-geo-guide-switch-ti-gan-you-xi-v1"
+      }
+    ],
+    "game": {
+      "platform": "Switch",
+      "modes": [
+        "单人",
+        "同屏双人",
+        "在线联机",
+        "多人聚会",
+        "体感运动"
+      ],
+      "genre": "客厅运动"
+    },
+    "source": "https://ec.nintendo.com/HK/zh/titles/70010000049934",
+    "sourceTitle": "任天堂香港 · Nintendo Switch 运动"
+  },
+  {
+    "id": 279,
+    "title": "健身环大冒险",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "运动健身"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "给觉得重复训练枯燥的人，把每天想做的运动变成一段小冒险",
+    "tip": "确认含 Ring-Con、腿部固定带和游戏本体，需原款 Joy-Con，套装一般不含手柄。",
+    "keywords": "Ring Fit Adventure 健身环 体感 锻炼 任天堂 Nintendo NS 卡带",
+    "offers": [
+      {
+        "name": "任天堂 健身环大冒险",
+        "price": 369,
+        "sku": "100078620102",
+        "reference": "https://dir.jd.com/guide/jd-geo-guide-switch-you-xi-ka-dai-zi-ying-v1"
+      }
+    ],
+    "game": {
+      "platform": "Switch",
+      "modes": [
+        "单人",
+        "体感运动"
+      ],
+      "genre": "健身冒险"
+    },
+    "source": "https://www.nintendo.com/hk/switch/ringadventure/products/soft.html",
+    "sourceTitle": "任天堂香港 · 健身环大冒险"
+  },
+  {
+    "id": 280,
+    "title": "宝可梦 紫",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "亲子探索"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "喜欢图鉴和交换收藏的朋友可以组建自己的队伍，再一起去野外冒险",
+    "tip": "确认对方想要朱还是紫。与朋友联机需核实各自设备和版本。",
+    "keywords": "Pokémon Violet pokemon 朱紫 口袋妖怪 任天堂 Nintendo NS 卡带 异地 线上",
+    "offers": [
+      {
+        "name": "Switch 港服下载版 · HK$329",
+        "hkd": 329,
+        "price": 281.11,
+        "url": "https://ec.nintendo.com/HK/zh/titles/70010000053974"
+      },
+      {
+        "name": "宝可梦朱紫 紫",
+        "price": 319,
+        "sku": "25724104345",
+        "reference": "https://dir.jd.com/guide/jd-geo-guide-switch-you-xi-ka-dai-v1"
+      }
+    ],
+    "game": {
+      "platform": "Switch",
+      "modes": [
+        "单人",
+        "在线联机"
+      ],
+      "genre": "收集冒险"
+    },
+    "source": "https://ec.nintendo.com/HK/zh/titles/70010000053974",
+    "sourceTitle": "任天堂香港 · 宝可梦 紫"
+  },
+  {
+    "id": 281,
+    "title": "超级马力欧 奥德赛",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "亲子探索"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "喜欢收集隐藏物件的人能一站站逛不同的国度，也可以邀请身边人帮忙",
+    "tip": "双人时一位控制帽子，适合愿意配合的搭档。留意二手卡成色。",
+    "keywords": "马里奥奥德赛 Super Mario Odyssey 任天堂 Nintendo NS 卡带 本地双人 双人同屏",
+    "offers": [
+      {
+        "name": "任天堂《超级马里奥 奥德赛》二手卡带",
+        "price": 264,
+        "sku": "10074978780643",
+        "reference": "https://dir.jd.com/guide/jd-geo-guide-switch-2-you-xi-ka-dai-er-shou-v1"
+      },
+      {
+        "name": "Switch 港服下载版 · HK$329",
+        "hkd": 329,
+        "price": 281.11,
+        "url": "https://ec.nintendo.com/HK/zh/titles/70010000009372"
+      }
+    ],
+    "game": {
+      "platform": "Switch",
+      "modes": [
+        "单人",
+        "同屏双人"
+      ],
+      "genre": "旅行冒险"
+    },
+    "source": "https://ec.nintendo.com/HK/zh/titles/70010000009372",
+    "sourceTitle": "任天堂香港 · 超级马力欧 奥德赛"
+  },
+  {
+    "id": 282,
+    "title": "路易吉洋馆 3",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "想体验一点紧张气氛又喜欢找线索的人，可以和伙伴一起探访古怪旅馆",
+    "tip": "主线双人需先解锁同伴角色，聚会模式与主线人数不同。",
+    "keywords": "路易吉鬼屋3 路易吉洋楼3 Luigi's Mansion 任天堂 Nintendo NS 卡带 本地双人 双人同屏 异地 线上",
+    "offers": [
+      {
+        "name": "Switch 港服下载版 · HK$329",
+        "hkd": 329,
+        "price": 281.11,
+        "url": "https://ec.nintendo.com/HK/zh/titles/70010000024566"
+      },
+      {
+        "name": "任天堂 路易吉鬼屋3",
+        "price": 289,
+        "sku": "100253304194",
+        "reference": "https://dir.jd.com/guide/jd-geo-guide-jing-dong-zi-ying-ren-tian-tang-ka-dai-v1"
+      }
+    ],
+    "game": {
+      "platform": "Switch",
+      "modes": [
+        "单人",
+        "同屏双人",
+        "在线联机",
+        "多人聚会"
+      ],
+      "genre": "趣味解谜"
+    },
+    "source": "https://ec.nintendo.com/HK/zh/titles/70010000024566",
+    "sourceTitle": "任天堂香港 · 路易吉洋馆 3"
+  },
+  {
+    "id": 283,
+    "title": "斯普拉遁 3",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "让喜欢组队的朋友用一场色彩鲜艳的涂地赛庆生，赛后还能交换战术",
+    "tip": "一台主机不能同屏对战，联网对战要先查会员和网络条件。",
+    "keywords": "Splatoon 3 喷射战士3 喷射 乌贼 任天堂 Nintendo NS 卡带 异地 线上",
+    "offers": [
+      {
+        "name": "任天堂 Switch《喷射战士3》",
+        "price": 245,
+        "sku": "56039641045",
+        "reference": "https://dir.jd.com/guide/jd-geo-guide-switch-ka-dai-v1"
+      },
+      {
+        "name": "Switch 港服下载版 · HK$329",
+        "hkd": 329,
+        "price": 281.11,
+        "url": "https://ec.nintendo.com/HK/zh/titles/70010000046398"
+      }
+    ],
+    "game": {
+      "platform": "Switch",
+      "modes": [
+        "单人",
+        "在线联机",
+        "多人聚会"
+      ],
+      "genre": "涂地对战"
+    },
+    "source": "https://ec.nintendo.com/HK/zh/titles/70010000046398",
+    "sourceTitle": "任天堂香港 · 斯普拉遁 3"
+  },
+  {
+    "id": 284,
+    "title": "任天堂明星大乱斗 特别版",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "喜欢朋友间切磋的人可以开一场小擂台，轮流换选手不用等太久",
+    "tip": "斗士通行证属于追加内容，先确认是否已有游戏本体。",
+    "keywords": "任天堂全明星 格斗 Smash Bros Ultimate 任天堂 Nintendo NS 卡带 本地双人 双人同屏 异地 线上",
+    "offers": [
+      {
+        "name": "Switch 港服下载版 · HK$329",
+        "hkd": 329,
+        "price": 281.11,
+        "url": "https://ec.nintendo.com/HK/zh/titles/70010000012908"
+      }
+    ],
+    "game": {
+      "platform": "Switch",
+      "modes": [
+        "单人",
+        "同屏双人",
+        "在线联机",
+        "多人聚会"
+      ],
+      "genre": "聚会格斗"
+    },
+    "source": "https://ec.nintendo.com/HK/zh/titles/70010000012908",
+    "sourceTitle": "任天堂香港 · 任天堂明星大乱斗 特别版"
+  },
+  {
+    "id": 285,
+    "title": "皮克敏 4",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "亲子探索"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "喜欢安排任务的玩家会享受指挥小队搬运宝藏、把事情一件件做完",
+    "tip": "故事模式里第二位玩家以辅助为主，也可选择对战模式。",
+    "keywords": "Pikmin 4 皮克敏 搬运 策略 任天堂 Nintendo NS 卡带 本地双人 双人同屏",
+    "offers": [
+      {
+        "name": "Switch 港服下载版 · HK$329",
+        "hkd": 329,
+        "price": 281.11,
+        "url": "https://ec.nintendo.com/HK/zh/titles/70010000063719"
+      }
+    ],
+    "game": {
+      "platform": "Switch",
+      "modes": [
+        "单人",
+        "同屏双人"
+      ],
+      "genre": "策略探索"
+    },
+    "source": "https://ec.nintendo.com/HK/zh/titles/70010000063719",
+    "sourceTitle": "任天堂香港 · 皮克敏 4"
+  },
+  {
+    "id": 286,
+    "title": "马力欧赛车世界",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "亲子探索"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "喜欢车队聚会的人可以先在旷野兜风，再决定从哪条路线开赛",
+    "tip": "仅限 Switch 2。先问是不是已有包含本作的主机套装。",
+    "keywords": "马里奥赛车世界 Mario Kart World 马车世界 任天堂 Nintendo NS2 Switch2 本地双人 双人同屏 异地 线上",
+    "offers": [
+      {
+        "name": "Switch 2 港服下载版 · HK$499",
+        "hkd": 499,
+        "price": 426.37,
+        "url": "https://ec.nintendo.com/HK/zh/titles/70010000096808"
+      }
+    ],
+    "game": {
+      "platform": "Switch 2",
+      "modes": [
+        "单人",
+        "同屏双人",
+        "在线联机",
+        "多人聚会"
+      ],
+      "genre": "开放赛道"
+    },
+    "source": "https://ec.nintendo.com/HK/zh/titles/70010000096808",
+    "sourceTitle": "任天堂香港 · 马力欧赛车世界"
+  },
+  {
+    "id": 287,
+    "title": "咚奇刚 蕉力全开",
+    "category": "游戏精选",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "亲子探索"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "给热爱发掘隐藏路线的人一整个能敲开地形、往地下探险的世界",
+    "tip": "仅限 Switch 2。双人合作时两位玩家承担的操作不同。",
+    "keywords": "Donkey Kong Bananza 大金刚 破坏 任天堂 Nintendo NS2 Switch2 本地双人 双人同屏",
+    "offers": [
+      {
+        "name": "任天堂 Switch2 咚奇刚 蕉力全开 卡带",
+        "price": 358,
+        "sku": "10187370950291",
+        "reference": "https://dir.jd.com/guide/jd-geo-guide-switch-2-ka-dai-v1"
+      },
+      {
+        "name": "任天堂 咚奇刚 蕉力全开",
+        "price": 379,
+        "sku": "100189471469",
+        "reference": "https://dir.jd.com/guide/jd-geo-guide-switch-2-you-xi-ka-dai-jing-dong-zi-ying-v1"
+      },
+      {
+        "name": "Switch 2 港服下载版 · HK$449",
+        "hkd": 449,
+        "price": 383.65,
+        "url": "https://ec.nintendo.com/HK/zh/titles/70010000096812"
+      }
+    ],
+    "game": {
+      "platform": "Switch 2",
+      "modes": [
+        "单人",
+        "同屏双人"
+      ],
+      "genre": "动作冒险"
+    },
+    "source": "https://ec.nintendo.com/HK/zh/titles/70010000096812",
+    "sourceTitle": "任天堂香港 · 咚奇刚 蕉力全开"
+  },
+  {
+    "id": 288,
+    "title": "Switch 收纳包",
+    "category": "游戏装备",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "旅行户外"
+    ],
+    "flags": [
+      "尺寸"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "让经常带主机通勤的人能把主机和常用卡带一起装好",
+    "tip": "核对 Lite、原版、OLED 或二代，装保护壳后再量尺寸。",
+    "keywords": "掌机 保护套 NS 旅行",
+    "offers": [
+      {
+        "name": "绿联 LP286",
+        "price": 29.9,
+        "sku": "100010196472"
+      },
+      {
+        "name": "毕亚兹 yx27",
+        "price": 35.9,
+        "sku": "100035882348"
+      },
+      {
+        "name": "毕亚兹 OLED/NS1收纳包",
+        "price": 35.9,
+        "sku": "100359202532"
+      },
+      {
+        "name": "顽键侠 Switch通用收纳包",
+        "price": 47.1,
+        "sku": "10123357040104"
+      },
+      {
+        "name": "Jemdo 锦读 Switch2",
+        "price": 68,
+        "sku": "100185557881"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-switch-shou-na-v1",
+    "sourceTitle": "Switch收纳配件怎么选？从机型适配到容量分区的判断框架"
+  },
+  {
+    "id": 289,
+    "title": "Switch 卡带收纳盒",
+    "category": "游戏装备",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "潮玩收藏"
+    ],
+    "flags": [],
+    "styles": [
+      "实用"
+    ],
+    "reason": "把散落在抽屉里的卡带摆成一排，出门前像选唱片一样挑游戏",
+    "tip": "核对卡槽数量和扣合方式，收纳盒不含游戏。",
+    "keywords": "卡盒 Nintendo Switch 游戏卡",
+    "offers": [
+      {
+        "name": "轻便小卡盒",
+        "price": 25,
+        "url": "https://search.jd.com/Search?enc=utf-8&keyword=Switch%20%E5%8D%A1%E5%B8%A6%E6%94%B6%E7%BA%B3%E7%9B%92"
+      },
+      {
+        "name": "大容量防护盒",
+        "price": 69,
+        "url": "https://search.jd.com/Search?enc=utf-8&keyword=Switch%20%E5%8D%A1%E5%B8%A6%E6%94%B6%E7%BA%B3%E7%9B%92"
+      }
+    ],
+    "kind": "plan",
+    "source": "https://search.jd.com/Search?enc=utf-8&keyword=Switch%20%E5%8D%A1%E5%B8%A6%E6%94%B6%E7%BA%B3%E7%9B%92",
+    "sourceTitle": "京东搜索 · Switch 卡带收纳盒"
+  },
+  {
+    "id": 290,
+    "title": "Switch Pro 手柄",
+    "category": "游戏装备",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "给习惯接电视玩的朋友，一个能双手握住的控制器比再买一份游戏更实用",
+    "tip": "确认主机代数、游戏支持和型号，留意配对与唤醒功能。",
+    "keywords": "任天堂 NS 游戏手柄",
+    "offers": [
+      {
+        "name": "任天堂 Switch Pro 手柄（NS1 版）",
+        "price": 309,
+        "sku": "51340465769"
+      },
+      {
+        "name": "任天堂 Switch Pro 手柄（日版）",
+        "price": 409,
+        "sku": "100157141588"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-pro-shou-bing-v1",
+    "sourceTitle": "Pro手柄怎么选？先分清原装生态与跨平台操控"
+  },
+  {
+    "id": 291,
+    "title": "Switch 分体手柄",
+    "category": "游戏装备",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "运动健身"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "生日聚会多备一对手柄，想加入下一局的人就不用等了",
+    "tip": "Joy-Con 与 Joy-Con 2 安装方式不同，第三方款还要核对体感支持。",
+    "keywords": "Joy-Con Joycon 体感 双人",
+    "offers": [
+      {
+        "name": "风暴妖龙 S201",
+        "price": 89.9,
+        "sku": "10097013674833"
+      },
+      {
+        "name": "澳加狮 J20",
+        "price": 199,
+        "sku": "10120901936481"
+      },
+      {
+        "name": "魔派 双子星二代HD",
+        "price": 269,
+        "sku": "100276500302"
+      },
+      {
+        "name": "任天堂 Joy-Con",
+        "price": 389,
+        "sku": "100053843804",
+        "reference": "https://dir.jd.com/guide/jd-geo-guide-switch-shou-bing-jing-dong-zi-ying-v1"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-switch-joy-con-shou-bing-v1",
+    "sourceTitle": "Switch分体手柄怎么选？从兼容、摇杆到体感的判断框架"
+  },
+  {
+    "id": 292,
+    "title": "Switch 便携底座",
+    "category": "游戏装备",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "旅行户外"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "让常把主机带去朋友家的人省去反复拆电视柜接线的麻烦",
+    "tip": "核对机型、电源和视频输出能力，Lite 不能接电视游玩。",
+    "keywords": "掌机 电视 投屏 HDMI",
+    "offers": [
+      {
+        "name": "京川旭 Switch便携底座",
+        "price": 39.98,
+        "sku": "10172842666775"
+      },
+      {
+        "name": "怪力熊 Switch便携底座",
+        "price": 50,
+        "sku": "10112137034146"
+      },
+      {
+        "name": "毕亚兹 yz109",
+        "price": 67.4,
+        "sku": "100210983419"
+      },
+      {
+        "name": "海备思 SWC01",
+        "price": 81.2,
+        "sku": "100294999692"
+      },
+      {
+        "name": "颖果 六合一多功能底座",
+        "price": 129,
+        "sku": "10062492504833"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-switch-dian-shi-di-zuo-v1",
+    "sourceTitle": "Switch电视底座怎么选？从机型兼容到接口扩展的判断框架"
+  },
+  {
+    "id": 293,
+    "title": "Steam Deck 掌机",
+    "category": "游戏装备",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "旅行户外"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "给有一长串电脑游戏想玩的人，在沙发上也能慢慢清掉愿望清单",
+    "tip": "比较屏幕和存储，先看常玩游戏的 Deck 验证状态与售后。",
+    "keywords": "PC 游戏掌机 便携 OLED",
+    "offers": [
+      {
+        "name": "Steam Deck LCD 64G",
+        "price": 2858,
+        "sku": "10230259870973"
+      },
+      {
+        "name": "Steam Deck LCD 512GB",
+        "price": 3898,
+        "sku": "10214925245908"
+      },
+      {
+        "name": "Steam Deck OLED 1T 柔光屏 双系统",
+        "price": 4898,
+        "sku": "10163050694687"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-steam-deck-zhang-ji-v1",
+    "sourceTitle": "Steam Deck掌机：屏幕、存储与系统版本怎么权衡"
+  },
+  {
+    "id": 294,
+    "title": "游戏语音耳机",
+    "category": "游戏装备",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "音乐影音"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "一起联机时能把临时战术说清楚，也给夜间的室友留点安静",
+    "tip": "确认接口能用于目标设备，眼镜用户可先试夹力。",
+    "keywords": "电竞 连麦 头戴式 开黑",
+    "offers": [
+      {
+        "name": "西伯利亚 V13U",
+        "price": 99,
+        "sku": "100102268863"
+      },
+      {
+        "name": "雷蛇 北海巨妖标准版X",
+        "price": 99,
+        "sku": "100006601306"
+      },
+      {
+        "name": "雷柏 VH300S",
+        "price": 109,
+        "sku": "100064326497"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-yin-yue-yun-dong-you-xi-er-ji-v1",
+    "sourceTitle": "音乐运动游戏耳机怎么选？先分清场景，再看佩戴与连接"
+  },
+  {
+    "id": 295,
+    "title": "高刷新率电竞显示器",
+    "category": "游戏装备",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "日常通勤"
+    ],
+    "flags": [
+      "电子",
+      "尺寸"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "喜欢赛车或动作游戏的人会在意画面跟手感，平时也能接电脑工作",
+    "tip": "先看显卡、桌深与线材能否支持想要的分辨率和刷新率。",
+    "keywords": "游戏屏幕 桌搭",
+    "offers": [
+      {
+        "name": "SANC N50Pro6",
+        "price": 602,
+        "sku": "100164234095"
+      },
+      {
+        "name": "SANC G41",
+        "price": 789,
+        "sku": "100125822378"
+      },
+      {
+        "name": "SANC G4Q",
+        "price": 1033,
+        "sku": "100114675552"
+      },
+      {
+        "name": "SANC G75护眼版",
+        "price": 1256,
+        "sku": "100330542854"
+      },
+      {
+        "name": "SANC K5M",
+        "price": 1733,
+        "sku": "100326271122"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-sanc-dian-jing-xian-shi-qi-v1",
+    "sourceTitle": "电竞显示器怎么选？先定尺寸分辨率，再谈刷新率和面板"
+  },
+  {
+    "id": 296,
+    "title": "模拟赛车方向盘",
+    "category": "游戏装备",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "运动健身"
+    ],
+    "flags": [
+      "电子",
+      "尺寸"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "让总用键盘跑山路的人把桌子变成驾驶位，一起挑战单圈记录",
+    "tip": "先查游戏支持列表、夹具宽度和踏板是否包含。",
+    "keywords": "游戏 竞速 踏板 驾驶",
+    "offers": [
+      {
+        "name": "莱仕达 V9Gen2",
+        "price": 649,
+        "sku": "100111408346"
+      },
+      {
+        "name": "莱仕达 V9GEN",
+        "price": 828,
+        "sku": "10040508217551"
+      },
+      {
+        "name": "莱仕达 V10PRO",
+        "price": 1176,
+        "sku": "10090116673958"
+      },
+      {
+        "name": "莱仕达 VD4",
+        "price": 1598,
+        "sku": "10174663285346"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-f1-sai-che-fang-xiang-pan-you-xi-fang-xiang-pan-di-jia-lai-shi-da-v1",
+    "sourceTitle": "游戏方向盘怎么选？从力反馈、平台兼容到套装完整度的判断框架"
+  },
+  {
+    "id": 297,
+    "title": "电竞椅",
+    "category": "游戏装备",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "日常通勤"
+    ],
+    "flags": [
+      "尺寸"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "陪对方把常坐的位置调舒服，打完一局还能靠着聊会儿天",
+    "tip": "按照桌高、身高和座深试坐，确认入户和安装。",
+    "keywords": "座椅 桌搭 游戏",
+    "offers": [
+      {
+        "name": "罗鹿 超纤皮电竞椅",
+        "price": 165,
+        "sku": "10213717299239"
+      },
+      {
+        "name": "全品屋 网布电竞椅",
+        "price": 179,
+        "sku": "100300713628"
+      },
+      {
+        "name": "惠寻 满配可躺电竞椅",
+        "price": 248,
+        "sku": "10132813622988"
+      },
+      {
+        "name": "科幻猩 星辉电竞椅",
+        "price": 317.8,
+        "sku": "10156683801520"
+      },
+      {
+        "name": "南皇 5代按摩款电竞椅",
+        "price": 350,
+        "sku": "10190283682576"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-dian-nao-dian-jing-yi-v1",
+    "sourceTitle": "电竞椅怎么选？气压杆、座深与后仰角度的判断框架"
+  },
+  {
+    "id": 298,
+    "title": "大号电竞鼠标垫",
+    "category": "游戏装备",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "日常通勤"
+    ],
+    "flags": [
+      "尺寸"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "习惯大幅甩鼠标的朋友有了完整操作空间，桌面也更统一",
+    "tip": "量净桌面，确认是长桌垫还是方形鼠标垫。",
+    "keywords": "桌垫 桌搭 游戏",
+    "offers": [
+      {
+        "name": "灵蛇 P51",
+        "price": 29.9,
+        "sku": "100051884423"
+      },
+      {
+        "name": "赛睿 QcK Large",
+        "price": 89,
+        "sku": "130872"
+      },
+      {
+        "name": "CHERRY ACE",
+        "price": 199,
+        "sku": "100288292926"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-dian-jing-fang-shu-biao-dian-v1",
+    "sourceTitle": "电竞房鼠标垫，先按桌面定尺寸，再挑底胶和厚度"
+  },
+  {
+    "id": 299,
+    "title": "游戏手柄支架",
+    "category": "游戏装备",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "家居布置"
+    ],
+    "flags": [],
+    "styles": [
+      "实用"
+    ],
+    "reason": "给喜欢收藏不同配色手柄的人一个展示角，放下时也有固定位置",
+    "tip": "控制器外形要放得稳，确认是纯支架还是充电款。",
+    "keywords": "桌搭 收纳 置物架",
+    "offers": [
+      {
+        "name": "aolion 游戏手柄通用支架 #41",
+        "price": 19,
+        "sku": "10040592003531"
+      },
+      {
+        "name": "拓思曼 透明双层多功能支架",
+        "price": 23.42,
+        "sku": "10114231446081"
+      },
+      {
+        "name": "毕亚兹 BIAZE yz66 手柄双层挂架",
+        "price": 29,
+        "sku": "100056748466"
+      },
+      {
+        "name": "QSWRITE 胡桃木两层二合一支架",
+        "price": 158,
+        "sku": "10190137819894"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-you-xi-shou-bing-zhi-wu-jia-v1",
+    "sourceTitle": "游戏手柄置物架怎么选？从收纳形态到桌面占位的判断框架"
+  },
+  {
+    "id": 300,
+    "title": "街机摇杆",
+    "category": "游戏装备",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "潮玩收藏"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "把两个人小时候排队玩街机的记忆搬到桌上，约一场老友赛",
+    "tip": "确认游戏平台、按键布局和目标游戏兼容性。",
+    "keywords": "格斗街机 游戏 拳皇",
+    "offers": [
+      {
+        "name": "拳霸 N1-BG",
+        "price": 186,
+        "sku": "100064106489"
+      },
+      {
+        "name": "HORI SPF-038 MINI",
+        "price": 388,
+        "sku": "10095410619351"
+      },
+      {
+        "name": "八位堂 街机摇杆V3",
+        "price": 499,
+        "sku": "100015819262"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-dian-nao-yao-gan-v1",
+    "sourceTitle": "电脑摇杆选购：游戏类型、连接方式与预算怎么权衡"
+  },
+  {
+    "id": 301,
+    "title": "桌上足球机",
+    "category": "游戏装备",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "运动健身",
+      "亲子探索"
+    ],
+    "flags": [
+      "尺寸"
+    ],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "两个人面对面就能开场，给喜欢动手的家庭准备一次小联赛",
+    "tip": "核对桌面宽度、伸杆空间和适龄说明。",
+    "keywords": "桌面足球 双人 桌游 聚会",
+    "offers": [
+      {
+        "name": "乐爱祥6杆双人桌式足球机",
+        "price": 61.9,
+        "sku": "100055494208"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-er-tong-shi-nei-yun-dong-wan-ju-v1",
+    "sourceTitle": "客厅不大也能动？儿童室内运动玩具看空间和玩法"
+  },
+  {
+    "id": 302,
+    "title": "UNO 聚会纸牌",
+    "category": "游戏装备",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "游戏数码",
+      "潮玩收藏"
+    ],
+    "flags": [],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "一小盒就能带去野餐或宿舍，朋友到齐前也能先来几轮",
+    "tip": "标准版和双面版规则有别，按参加者年龄选择。",
+    "keywords": "优诺 桌游 卡牌 多人",
+    "offers": [
+      {
+        "name": "UNO W2085",
+        "price": 25.4,
+        "sku": "100097314672"
+      },
+      {
+        "name": "UNO 经典版112张套装",
+        "price": 28,
+        "sku": "10213374706837"
+      },
+      {
+        "name": "UNO DRD00",
+        "price": 29.9,
+        "sku": "100133320619"
+      },
+      {
+        "name": "UNO GDR44",
+        "price": 30.8,
+        "sku": "100097314658"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-uno-ka-pai-zhuo-you-pei-jian-da-pei-tao-zhuang-v1",
+    "sourceTitle": "卡牌桌游怎么搭配才不闲置？材质、玩法与收纳的判断框架"
+  },
+  {
+    "id": 303,
+    "title": "国际象棋套装",
+    "category": "游戏装备",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "潮玩收藏",
+      "亲子探索"
+    ],
+    "flags": [],
+    "styles": [
+      "有趣"
+    ],
+    "reason": "想找一项周末能和家人反复玩的活动，可以从一盘慢棋开始",
+    "tip": "确认是国际象棋全套，出门用优先选折叠或磁吸款。",
+    "keywords": "西洋棋 双人 桌游 棋盘",
+    "offers": [
+      {
+        "name": "便携折叠棋盘与棋子",
+        "price": 49,
+        "url": "https://search.jd.com/Search?enc=utf-8&keyword=%E5%9B%BD%E9%99%85%E8%B1%A1%E6%A3%8B%E5%A5%97%E8%A3%85"
+      },
+      {
+        "name": "木质礼盒棋具",
+        "price": 189,
+        "url": "https://search.jd.com/Search?enc=utf-8&keyword=%E5%9B%BD%E9%99%85%E8%B1%A1%E6%A3%8B%E5%A5%97%E8%A3%85"
+      }
+    ],
+    "kind": "plan",
+    "source": "https://search.jd.com/Search?enc=utf-8&keyword=%E5%9B%BD%E9%99%85%E8%B1%A1%E6%A3%8B%E5%A5%97%E8%A3%85",
+    "sourceTitle": "京东搜索 · 国际象棋套装"
+  },
+  {
+    "id": 304,
+    "title": "车载手机支架",
+    "category": "汽车出行",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "汽车自驾",
+      "日常通勤"
+    ],
+    "flags": [
+      "尺寸"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "刚开始自驾的朋友有个固定放导航的位置，每次出发都省心",
+    "tip": "核对车型、出风口和手机宽度，避开视线和气囊区域。",
+    "keywords": "汽车 导航 新车",
+    "offers": [
+      {
+        "name": "LCARS 车载手机支架（吸盘伸缩款）",
+        "price": 17.9,
+        "sku": "10107558470480"
+      },
+      {
+        "name": "绿联 MagSafe 磁吸车载手机支架",
+        "price": 28.7,
+        "sku": "100013563346"
+      },
+      {
+        "name": "倍思 车载手机支架（出风口重力款）",
+        "price": 28.9,
+        "sku": "100032638614"
+      },
+      {
+        "name": "万乐途 车载手机支架（机械臂吸盘款）",
+        "price": 44.3,
+        "sku": "100279735398"
+      },
+      {
+        "name": "飞利浦 车载手机支架 2309",
+        "price": 61.1,
+        "sku": "2052097"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-qi-che-dao-hang-shou-ji-zhi-jia-v1",
+    "sourceTitle": "车载手机支架怎么选？从安装方式到取放习惯的判断框架"
+  },
+  {
+    "id": 305,
+    "title": "行车记录仪",
+    "category": "汽车出行",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "汽车自驾",
+      "游戏数码"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "喜欢自驾的人可以把路上的风景和行车记录一起留下",
+    "tip": "确认前后录制需求、存储卡、安装和供电方式。",
+    "keywords": "汽车 新车 摄像",
+    "offers": [
+      {
+        "name": "威路特C60",
+        "price": 239,
+        "sku": "100036529392"
+      },
+      {
+        "name": "凌度HS880BAir",
+        "price": 350,
+        "sku": "100001734991"
+      },
+      {
+        "name": "海康威视N6+",
+        "price": 388.9,
+        "sku": "100067888479"
+      },
+      {
+        "name": "凌度HS880EMax",
+        "price": 470,
+        "sku": "100159976575"
+      },
+      {
+        "name": "360 M320",
+        "price": 526,
+        "sku": "100027916522"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-xing-che-ji-lu-yi-qian-hou-shuang-lu-v1",
+    "sourceTitle": "行车记录仪怎么选？先搞懂画质、供电和形态这三件事"
+  },
+  {
+    "id": 306,
+    "title": "便携车载吸尘器",
+    "category": "汽车出行",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "汽车自驾",
+      "家居布置"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "带宠物出门或在车里吃零食的人，终于有工具处理座椅缝隙",
+    "tip": "看吸嘴、滤网耗材与电源方式。",
+    "keywords": "汽车 清洁 宠物",
+    "offers": [
+      {
+        "name": "智国者车载吸尘器",
+        "price": 80.71,
+        "sku": "100111015779"
+      },
+      {
+        "name": "爱图腾 Y8Max+",
+        "price": 155.9,
+        "sku": "100357653428"
+      },
+      {
+        "name": "小米米家随手吸尘器 SSXCQ01XY",
+        "price": 207.4,
+        "sku": "100021396586"
+      },
+      {
+        "name": "米家折叠随手吸 mjxcq02qw",
+        "price": 224,
+        "sku": "100332339543"
+      },
+      {
+        "name": "荣耀亲选 VX200",
+        "price": 249,
+        "sku": "100304665881"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-che-zai-xi-chen-qi-xi-li-v1",
+    "sourceTitle": "车载吸尘器怎么选？先分清标称吸力和实际吸力"
+  },
+  {
+    "id": 307,
+    "title": "汽车充气泵",
+    "category": "汽车出行",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "汽车自驾",
+      "旅行户外"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "给常跑远途的家人备一件旅途中能用到的小工具",
+    "tip": "确认车上供电接口、气管长度和适用轮胎。",
+    "keywords": "胎压 自驾 车载",
+    "offers": [
+      {
+        "name": "随途 数显有线充气泵",
+        "price": 59,
+        "sku": "10131075035690"
+      },
+      {
+        "name": "埠威 PL01",
+        "price": 85.9,
+        "sku": "100205621104"
+      },
+      {
+        "name": "卫程 有线数显充气泵",
+        "price": 99,
+        "sku": "100059002805"
+      },
+      {
+        "name": "铁将军 P05pro",
+        "price": 106,
+        "sku": "100036202815"
+      },
+      {
+        "name": "米其林 M2201",
+        "price": 148,
+        "sku": "100039164495"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-qi-che-chong-qi-beng-you-xian-v1",
+    "sourceTitle": "汽车充气泵有线款怎么选？供电方式、线长与胎压预设的判断框架"
+  },
+  {
+    "id": 308,
+    "title": "车内香氛",
+    "category": "汽车出行",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "汽车自驾",
+      "美妆香氛"
+    ],
+    "flags": [
+      "香味"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "把熟悉的木质或柑橘气味放进上下班的路上",
+    "tip": "先确认同车人都能接受香味，问清安装方式。",
+    "keywords": "汽车 车载香水 香薰",
+    "offers": [
+      {
+        "name": "IDX 大吉岭茶香水",
+        "price": 48,
+        "sku": "100152408175"
+      },
+      {
+        "name": "亿拉福 AI车载香薰机",
+        "price": 59,
+        "sku": "100190060798"
+      },
+      {
+        "name": "惠车猫 栀子花车载香薰",
+        "price": 89,
+        "sku": "100079268580"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-che-zai-xiang-shui-jing-dong-zi-ying-v1",
+    "sourceTitle": "车载香水京东自营怎么选？先看形态、香调与挥发时长的判断框架"
+  },
+  {
+    "id": 309,
+    "title": "车载冰箱",
+    "category": "汽车出行",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "汽车自驾",
+      "旅行户外",
+      "美食甜点"
+    ],
+    "flags": [
+      "电子",
+      "尺寸"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "让喜欢公路旅行的人在营地也能喝到出门前装好的冰饮",
+    "tip": "核对后备箱空间、电压和冷藏方式。",
+    "keywords": "汽车 露营 冷藏",
+    "offers": [
+      {
+        "name": "科敏10L车载冰箱",
+        "price": 231.3,
+        "sku": "100097327539"
+      },
+      {
+        "name": "美的 DC-15D01MI",
+        "price": 325.4,
+        "sku": "100247431689"
+      },
+      {
+        "name": "京东京造 CL30",
+        "price": 679,
+        "sku": "100054174433"
+      },
+      {
+        "name": "冰记 HC-18P5",
+        "price": 743,
+        "sku": "100092018593"
+      },
+      {
+        "name": "美的 CL-11SM",
+        "price": 763,
+        "sku": "100186910185"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-che-zai-bing-xiang-jing-dong-zi-ying-v1",
+    "sourceTitle": "车载冰箱怎么选？从制冷方式到供电场景的判断框架"
+  },
+  {
+    "id": 310,
+    "title": "后备箱收纳箱",
+    "category": "汽车出行",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "汽车自驾",
+      "旅行户外"
+    ],
+    "flags": [
+      "尺寸"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "给每次露营都得翻半天装备的人一组可以直接提走的箱子",
+    "tip": "先量轮拱之间的宽度和尾门高度。",
+    "keywords": "车载 汽车 整理",
+    "offers": [
+      {
+        "name": "知闻 多层后备箱储物箱",
+        "price": 78,
+        "sku": "10041684669076"
+      },
+      {
+        "name": "悦卡 YUECAR 三盖折叠收纳箱",
+        "price": 99,
+        "sku": "100015603844"
+      },
+      {
+        "name": "维简 户外旅行收纳箱",
+        "price": 109,
+        "sku": "100186189677"
+      },
+      {
+        "name": "京东京造 车载折叠收纳箱",
+        "price": 119,
+        "sku": "100028424278"
+      },
+      {
+        "name": "固特异 多功能折叠收纳箱",
+        "price": 139,
+        "sku": "100313128506"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-che-zai-shou-na-xiang-v1",
+    "sourceTitle": "车载收纳箱怎么选？从容量、箱体形态到取物方式的判断框架"
+  },
+  {
+    "id": 311,
+    "title": "洗车水枪",
+    "category": "汽车出行",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "汽车自驾"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "适合把周末洗车当作爱好的人，连轮毂缝隙也能慢慢照料",
+    "tip": "先确认可用水源，区分接管式和电动款。",
+    "keywords": "汽车 洗车机 自驾",
+    "offers": [
+      {
+        "name": "慧多多洗车水枪（增压伸缩管款）",
+        "price": 49.8,
+        "sku": "100099085982"
+      },
+      {
+        "name": "米家无线洗车机2",
+        "price": 298,
+        "sku": "100116209250"
+      },
+      {
+        "name": "智汇无线锂电洗车机（380W鼎配款）",
+        "price": 300,
+        "sku": "10086769276906"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-gao-ya-xi-che-shui-qiang-v1",
+    "sourceTitle": "高压洗车水枪怎么选？从供水方式到压力的判断框架"
+  },
+  {
+    "id": 312,
+    "title": "阅读台灯",
+    "category": "办公学习",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "阅读书写",
+      "日常通勤"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "给睡前还想读几页书的人照亮一个角落，桌上摊开书也看得清",
+    "tip": "量桌深，确认灯臂调节范围和调光方式。",
+    "keywords": "学习 照明 书桌",
+    "offers": [
+      {
+        "name": "佳视力 博学",
+        "price": 155,
+        "sku": "10211459846638"
+      },
+      {
+        "name": "适璞 研学",
+        "price": 209,
+        "sku": "10226928905107"
+      },
+      {
+        "name": "米家 台灯2",
+        "price": 234,
+        "sku": "100108322000"
+      },
+      {
+        "name": "鸿蒙智选 3Pro",
+        "price": 300,
+        "sku": "100066857888"
+      },
+      {
+        "name": "欧普照明 全光谱护眼台灯19",
+        "price": 470,
+        "sku": "10152700918079"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-zhi-neng-xue-xi-yue-du-tai-deng-v1",
+    "sourceTitle": "智能学习阅读台灯怎么选？光品质、使用条件与预算的判断框架"
+  },
+  {
+    "id": 313,
+    "title": "人体工学办公椅",
+    "category": "办公学习",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "日常通勤",
+      "家居布置"
+    ],
+    "flags": [
+      "尺寸"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "给长期在家办公的人，把试坐和调整椅子也当成礼物的一部分",
+    "tip": "核对座深、扶手高度和上门退换条件。",
+    "keywords": "办公 座椅 书房",
+    "offers": [
+      {
+        "name": "全品屋 人体工学椅",
+        "price": 359,
+        "sku": "100269902987"
+      },
+      {
+        "name": "黑白调P4 Pro",
+        "price": 563.52,
+        "sku": "10091553451783"
+      },
+      {
+        "name": "西昊B100Pro",
+        "price": 813.85,
+        "sku": "100169322551"
+      },
+      {
+        "name": "ENOVA乐瓦时尚家三代",
+        "price": 913.7,
+        "sku": "10221390309659"
+      },
+      {
+        "name": "ENOVA乐瓦合金大师2代",
+        "price": 1721.1,
+        "sku": "100345616516"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-ren-ti-gong-xue-yi-shao-wan-yao-v1",
+    "sourceTitle": "人体工学椅怎么选？想少弯腰，先看腰部支撑方式"
+  },
+  {
+    "id": 314,
+    "title": "显示器悬臂支架",
+    "category": "办公学习",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "日常通勤",
+      "游戏数码"
+    ],
+    "flags": [
+      "尺寸"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "把原来被底座占住的桌面留给笔记本或手写区",
+    "tip": "确认 VESA 孔距、屏幕重量和桌边能否上夹具。",
+    "keywords": "电脑 桌搭 办公",
+    "offers": [
+      {
+        "name": "Brateck E350ez",
+        "price": 129,
+        "sku": "100047022643"
+      },
+      {
+        "name": "AOC AM400PLUS",
+        "price": 359,
+        "sku": "100085064169"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-chuang-bian-xian-shi-qi-zhi-jia-v1",
+    "sourceTitle": "床边显示器支架怎么选？先看安装方式和承重"
+  },
+  {
+    "id": 315,
+    "title": "笔记本电脑支架",
+    "category": "办公学习",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "日常通勤",
+      "游戏数码"
+    ],
+    "flags": [
+      "尺寸"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "给在不同工位间切换的人一个可以随身带走的屏幕高度",
+    "tip": "按电脑尺寸和重量选，考虑是否已有外接键鼠。",
+    "keywords": "办公 桌搭 升降",
+    "offers": [
+      {
+        "name": "联想 X1 笔记本支架",
+        "price": 16.9,
+        "sku": "100159892170"
+      },
+      {
+        "name": "极川 全铝合金支架 X6银",
+        "price": 31.5,
+        "sku": "100010632710"
+      },
+      {
+        "name": "未来系 悬停旋转支架",
+        "price": 59.3,
+        "sku": "100141995974"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-bi-ji-ben-zhi-jia-v1",
+    "sourceTitle": "笔记本支架怎么选？先分清类型，再挑尺寸、调节和重量"
+  },
+  {
+    "id": 316,
+    "title": "桌面收纳架",
+    "category": "办公学习",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "日常通勤",
+      "阅读书写",
+      "家居布置"
+    ],
+    "flags": [
+      "尺寸"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "给桌面堆满笔记和书的人留一格专门放最近在读的东西",
+    "tip": "量好可用宽度和书本高度，确认承重。",
+    "keywords": "办公 收纳 书桌",
+    "offers": [
+      {
+        "name": "欧思林桌面置物架",
+        "price": 8.73,
+        "sku": "10214553627259"
+      },
+      {
+        "name": "无品牌伸缩桌面书架",
+        "price": 14.1,
+        "sku": "10226517153967"
+      },
+      {
+        "name": "安尔雅双层铁艺书架",
+        "price": 37.5,
+        "sku": "100064252870"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-zhuo-mian-shou-na-jia-v1",
+    "sourceTitle": "桌面收纳架怎么选？先定物件、再量尺寸的判断框架"
+  },
+  {
+    "id": 317,
+    "title": "专注番茄钟",
+    "category": "办公学习",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "日常通勤",
+      "阅读书写"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "送给准备考试的朋友一段能看见进度的专注时间，再附一张休息券",
+    "tip": "先问是否需要静音，区分可视倒计时和普通时钟。",
+    "keywords": "计时器 学习 备考",
+    "offers": [
+      {
+        "name": "猫太子可视化番茄计时器（机械款）",
+        "price": 39,
+        "sku": "100320438494"
+      },
+      {
+        "name": "得力可视化计时器（四合一番茄计时款）",
+        "price": 68,
+        "sku": "100276731575"
+      },
+      {
+        "name": "绿巨能 TK3",
+        "price": 178.9,
+        "sku": "100185553038"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-fan-qie-zhong-xue-sheng-zhuan-zhu-li-qi-mo-bei-kao-v1",
+    "sourceTitle": "计时器/番茄钟怎么选？番茄工作法与备考专注力的判断框架"
+  },
+  {
+    "id": 318,
+    "title": "家用碎纸机",
+    "category": "办公学习",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "日常通勤"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "常在家处理票据和纸质文件的人，收拾桌面时能省下撕纸时间",
+    "tip": "看进纸张数、噪音和纸箱容量。",
+    "keywords": "办公 快递单 文件",
+    "offers": [
+      {
+        "name": "得力（deli）GA510",
+        "price": 439,
+        "sku": "10211193049591"
+      },
+      {
+        "name": "三木（SUNWOOD）S27",
+        "price": 529,
+        "sku": "100191766834"
+      },
+      {
+        "name": "科密 Z-500",
+        "price": 619,
+        "sku": "100056100790"
+      },
+      {
+        "name": "震旦（AURORA）AS90MQ",
+        "price": 1099,
+        "sku": "100035544202"
+      },
+      {
+        "name": "科密 A9200",
+        "price": 3599,
+        "sku": "100030574241"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-sui-zhi-ji-xiao-xing-bao-mi-5-ji-v1",
+    "sourceTitle": "小型5级保密碎纸机，别只盯着保密等级买"
+  },
+  {
+    "id": 319,
+    "title": "标签打印机",
+    "category": "办公学习",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "日常通勤",
+      "家居布置"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "给喜欢分类整理的人，连香料瓶和数据线都能有自己的名字",
+    "tip": "先看标签带宽度、耗材价格与连接方式。",
+    "keywords": "整理 姓名贴 文具",
+    "offers": [
+      {
+        "name": "得力 GE350",
+        "price": 299,
+        "sku": "100101190654"
+      },
+      {
+        "name": "得力 GE350W",
+        "price": 389,
+        "sku": "100091233801"
+      },
+      {
+        "name": "得力 DL-886BW",
+        "price": 419,
+        "sku": "100003196340"
+      },
+      {
+        "name": "得力 DL-750W",
+        "price": 649,
+        "sku": "100006730716"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-de-li-lan-bo-yin-biao-qian-da-yin-ji-v1",
+    "sourceTitle": "标签打印机怎么选？先想清楚连接方式、打印宽度和精度这三件事"
+  },
+  {
+    "id": 320,
+    "title": "阳台香草种植箱",
+    "category": "鲜花绿植",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "花草园艺",
+      "家居布置",
+      "手作拼搭"
+    ],
+    "flags": [
+      "动手",
+      "尺寸"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "在窗边种下罗勒和薄荷，下一次见面就能用自己的香草做菜",
+    "tip": "根据阳台日照选种类，确认是否含土、种子和托盘。",
+    "keywords": "园艺 种菜 薄荷 罗勒",
+    "offers": [
+      {
+        "name": "小种植箱与种子",
+        "price": 39,
+        "url": "https://search.jd.com/Search?enc=utf-8&keyword=%E9%98%B3%E5%8F%B0%E9%A6%99%E8%8D%89%E7%A7%8D%E6%A4%8D%E7%AE%B1"
+      },
+      {
+        "name": "长槽种植箱和香草苗套装",
+        "price": 118,
+        "url": "https://search.jd.com/Search?enc=utf-8&keyword=%E9%98%B3%E5%8F%B0%E9%A6%99%E8%8D%89%E7%A7%8D%E6%A4%8D%E7%AE%B1"
+      }
+    ],
+    "kind": "plan",
+    "source": "https://search.jd.com/Search?enc=utf-8&keyword=%E9%98%B3%E5%8F%B0%E9%A6%99%E8%8D%89%E7%A7%8D%E6%A4%8D%E7%AE%B1",
+    "sourceTitle": "京东搜索 · 阳台香草种植箱"
+  },
+  {
+    "id": 321,
+    "title": "多肉组合盆栽",
+    "category": "鲜花绿植",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "花草园艺",
+      "家居布置"
+    ],
+    "flags": [
+      "易碎"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "把几种小植物种成一座迷你花园，适合有明亮窗台的朋友",
+    "tip": "看清是裸根、带盆成品还是材料包，问清冬季配送。",
+    "keywords": "植物 桌面 绿植",
+    "offers": [
+      {
+        "name": "无品牌 多肉植物组合套装",
+        "price": 6.4,
+        "sku": "10233245635491",
+        "reference": "https://dir.jd.com/guide/jd-geo-guide-ban-gong-shi-pen-zai-zhi-wu-v1"
+      },
+      {
+        "name": "花艺萌 小桥流水（含盆）",
+        "price": 19.8,
+        "sku": "10163673981915"
+      },
+      {
+        "name": "沭之美 DIY多肉50孔套装+工具+1壶",
+        "price": 58.8,
+        "sku": "100123127873"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-duo-rou-zhi-wu-zu-he-pen-zai-han-pen-han-tu-sui-ji-10-ge-mu-he-v1",
+    "sourceTitle": "多肉植物组合盆栽怎么选？从盆器空间、随机品种到DIY配件完整度的判断框架"
+  },
+  {
+    "id": 322,
+    "title": "园艺工具三件套",
+    "category": "鲜花绿植",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "花草园艺",
+      "手作拼搭"
+    ],
+    "flags": [
+      "动手"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "给开始认真换盆的人一套大小合适的铲耙，手边东西更顺手",
+    "tip": "花盆小就选迷你款，核对手柄和收纳。",
+    "keywords": "阳台 种花 种菜 小铲子",
+    "offers": [
+      {
+        "name": "京东京造 园艺工具三件套",
+        "price": 14.9,
+        "sku": "100211941082"
+      },
+      {
+        "name": "CPAI 园艺工具三件套",
+        "price": 16.05,
+        "sku": "10104453705608"
+      },
+      {
+        "name": "德力西电气 园艺三件套",
+        "price": 18.72,
+        "sku": "10112246929081"
+      },
+      {
+        "name": "百威狮（BERRYLION）园艺工具三件套",
+        "price": 20.9,
+        "sku": "100257527197"
+      },
+      {
+        "name": "绿族（lvzu）园艺工具三件套",
+        "price": 26.9,
+        "sku": "100113246787"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-yang-tai-zhong-hua-yuan-yi-gong-ju-pian-yi-v1",
+    "sourceTitle": "园艺工具怎么选？阳台种花省钱又耐用的判断框架"
+  },
+  {
+    "id": 323,
+    "title": "长嘴浇水壶",
+    "category": "鲜花绿植",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "花草园艺",
+      "家居布置"
+    ],
+    "flags": [],
+    "styles": [
+      "实用"
+    ],
+    "reason": "方便给摆得很密的几盆花逐一浇水，不用每次挪开叶片",
+    "tip": "核实容量和壶嘴长度，考虑装满后的重量。",
+    "keywords": "浇花 养花 园艺",
+    "offers": [
+      {
+        "name": "农宝 长嘴浇水壶",
+        "price": 12.7,
+        "sku": "100195939882"
+      },
+      {
+        "name": "奥美优 长嘴洒水壶",
+        "price": 20.6,
+        "sku": "100010924052"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-jiao-hua-pen-shui-hu-v1",
+    "sourceTitle": "浇花喷水壶怎么选？从出水方式到容量的判断框架"
+  },
+  {
+    "id": 324,
+    "title": "电动打蛋器",
+    "category": "厨房餐具",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "美食甜点",
+      "手作拼搭"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "给刚迷上做蛋糕的人，再写下一份想一起挑战的甜点菜单",
+    "tip": "确认手持或台式，问清配套搅拌头。",
+    "keywords": "烘焙 蛋糕 奶油",
+    "offers": [
+      {
+        "name": "荣事达 EGK511",
+        "price": 45.76,
+        "sku": "10058539570573"
+      },
+      {
+        "name": "九阳 S-LD150",
+        "price": 63.4,
+        "sku": "100007864601"
+      },
+      {
+        "name": "小熊 DDQ-F01K3",
+        "price": 80.1,
+        "sku": "100253547831"
+      },
+      {
+        "name": "祈和 970AN",
+        "price": 135,
+        "sku": "100266317664"
+      },
+      {
+        "name": "海氏 D1",
+        "price": 235,
+        "sku": "10182081178656"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-dian-dong-da-dan-qi-jia-yong-xiao-xing-v1",
+    "sourceTitle": "家用小型电动打蛋器：功率、档位与收纳怎么权衡"
+  },
+  {
+    "id": 325,
+    "title": "厨房电子秤",
+    "category": "厨房餐具",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "美食甜点",
+      "咖啡茶饮"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "让每次凭手感做饼干的朋友，能记下最喜欢的那份配比",
+    "tip": "核实量程、最小分度和去皮功能。",
+    "keywords": "烘焙 咖啡 称重",
+    "offers": [
+      {
+        "name": "拜杰 BJ 厨房电子秤",
+        "price": 16.9,
+        "sku": "100246813306"
+      },
+      {
+        "name": "味之享 jdx3a-01 厨房秤",
+        "price": 19.9,
+        "sku": "100083267195"
+      },
+      {
+        "name": "京东京造 厨房电子秤",
+        "price": 26.9,
+        "sku": "100024470317"
+      },
+      {
+        "name": "小熊 Bear 厨房电子秤",
+        "price": 58.7,
+        "sku": "100218135317"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-ke-cheng-v1",
+    "sourceTitle": "厨房电子秤怎么选？量程、精度与秤面的取舍框架"
+  },
+  {
+    "id": 326,
+    "title": "家用制冰机",
+    "category": "厨房餐具",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "美食甜点",
+      "咖啡茶饮"
+    ],
+    "flags": [
+      "电子",
+      "尺寸"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "给全年喝冰美式的人一个随时开张的家庭冰饮站",
+    "tip": "确认制冰速度、清洁方式和储冰条件。",
+    "keywords": "冷饮 冰咖啡 冰块",
+    "offers": [
+      {
+        "name": "美的 小冰狗",
+        "price": 218.99,
+        "sku": "10119629391978"
+      },
+      {
+        "name": "美的 MBJ-13D17EL",
+        "price": 257.65,
+        "sku": "100401315408"
+      },
+      {
+        "name": "惠康 抑菌自清洁方块冰制冰机",
+        "price": 469.41,
+        "sku": "100331852348"
+      },
+      {
+        "name": "美的 MBJ-12B01EC",
+        "price": 469.42,
+        "sku": "100414617688"
+      },
+      {
+        "name": "惠康 自吸大容量制冰机",
+        "price": 766.47,
+        "sku": "10033136996584"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-jia-yong-zhi-bing-ji-v1",
+    "sourceTitle": "家用制冰机怎么选？先看产冰量、冰型和清洗方式的判断框架"
+  },
+  {
+    "id": 327,
+    "title": "多功能电火锅",
+    "category": "厨房餐具",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "美食甜点",
+      "家居布置"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "把朋友聚餐的地点换到家里，第一次开锅就约好大家带什么菜",
+    "tip": "按人数选容量，确认用电条件和能否拆洗。",
+    "keywords": "聚会 宿舍 聚餐",
+    "offers": [
+      {
+        "name": "九阳 HG60-G100S",
+        "price": 163.07,
+        "sku": "100055352994"
+      },
+      {
+        "name": "荣事达 DCG04Y3",
+        "price": 169,
+        "sku": "100318593403"
+      },
+      {
+        "name": "美的 XZC2061",
+        "price": 198.88,
+        "sku": "100097209583"
+      },
+      {
+        "name": "九阳 G525S",
+        "price": 200.75,
+        "sku": "100061984933"
+      },
+      {
+        "name": "美的 HCG2816",
+        "price": 221,
+        "sku": "100124553855"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-duo-gong-neng-dian-huo-guo-zheng-zhu-yi-ti-dai-zheng-long-v1",
+    "sourceTitle": "多功能电火锅（蒸煮一体锅）怎么选？蒸得下、涮得开的判断框架"
+  },
+  {
+    "id": 328,
+    "title": "家用烤箱",
+    "category": "厨房餐具",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "美食甜点",
+      "手作拼搭"
+    ],
+    "flags": [
+      "电子",
+      "尺寸"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "喜欢试食谱的朋友可以从第一盘曲奇慢慢练到自制面包",
+    "tip": "量好台面和散热空间，看看能否放下常用烤盘。",
+    "keywords": "烘焙 面包 披萨",
+    "offers": [
+      {
+        "name": "苏泊尔 OJ42A802（42L 四层烤位款）",
+        "price": 299,
+        "sku": "10088717165778"
+      },
+      {
+        "name": "美的 MG38CB-AA三代",
+        "price": 325.49,
+        "sku": "100065868890"
+      },
+      {
+        "name": "苏泊尔 OJ42A802（带炉灯款）",
+        "price": 339,
+        "sku": "100072947664"
+      },
+      {
+        "name": "美的 P10Pro",
+        "price": 369,
+        "sku": "10230240244698"
+      },
+      {
+        "name": "高比克 5A",
+        "price": 987,
+        "sku": "10148752662069"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-duo-ceng-jia-yong-kao-xiang-v1",
+    "sourceTitle": "家用烤箱怎么选？多层烤位的判断框架"
+  },
+  {
+    "id": 329,
+    "title": "手持挂烫机",
+    "category": "居家生活",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "穿搭配饰",
+      "日常通勤",
+      "旅行户外"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "送给行李箱里总装着衬衫的人，出差前也能整理好衣服",
+    "tip": "比较机身重量、水箱和旅行目的地电压。",
+    "keywords": "出差 熨烫 衬衫",
+    "offers": [
+      {
+        "name": "志高（CHIGO） HX-6168",
+        "price": 36.65,
+        "sku": "10041920813763"
+      },
+      {
+        "name": "米家 MJGTJ02LF",
+        "price": 140,
+        "sku": "100098475286"
+      },
+      {
+        "name": "美的（Midea） YBJ21T1",
+        "price": 151.6,
+        "sku": "100030175630"
+      },
+      {
+        "name": "大宇（DAEWOO） HI-035S",
+        "price": 377.78,
+        "sku": "100424916520"
+      },
+      {
+        "name": "苏泊尔（SUPOR） EGH-S920A",
+        "price": 498.89,
+        "sku": "100212653638"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-shou-chi-gua-tang-ji-v1",
+    "sourceTitle": "选购手持挂烫机：蒸汽、便携与调温怎么权衡"
+  },
+  {
+    "id": 330,
+    "title": "白噪音播放器",
+    "category": "居家生活",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "家居布置",
+      "音乐影音"
+    ],
+    "flags": [
+      "电子"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "给习惯听雨声入睡的人一台不用打开手机的小音箱",
+    "tip": "先试听声音循环是否自然，确认定时和关灯功能。",
+    "keywords": "雨声 自然声 睡前 放松",
+    "offers": [
+      {
+        "name": "aiwa AH-37",
+        "price": 68,
+        "sku": "100325091234"
+      },
+      {
+        "name": "纽曼 PBS003",
+        "price": 110,
+        "sku": "100196944142"
+      },
+      {
+        "name": "几光 SM2L-B",
+        "price": 239,
+        "sku": "100152971864"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-bai-zao-yin-bo-fang-qi-v1",
+    "sourceTitle": "白噪音播放器：传音方式、声源与附加功能怎么权衡"
+  },
+  {
+    "id": 331,
+    "title": "纯棉床品四件套",
+    "category": "居家生活",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "家居布置"
+    ],
+    "flags": [
+      "尺寸"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "把新家第一晚的床铺换成喜欢的颜色，适合一起庆祝搬家和生日",
+    "tip": "核对床垫、被芯尺寸和床单或床笠款。",
+    "keywords": "卧室 床单 乔迁",
+    "offers": [
+      {
+        "name": "京东京造100%纯棉四件套（咖色）",
+        "price": 159,
+        "sku": "100218739025"
+      },
+      {
+        "name": "洁丽雅7A抗菌100%纯棉四件套",
+        "price": 187.1,
+        "sku": "100039661933"
+      },
+      {
+        "name": "无印良品10A抗菌全棉四件套",
+        "price": 227,
+        "sku": "100268762648"
+      },
+      {
+        "name": "京东京造60支纯棉四件套",
+        "price": 279,
+        "sku": "100204513380"
+      },
+      {
+        "name": "富安娜纯棉四件套（汐颜）",
+        "price": 373,
+        "sku": "2112125"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-chuang-shang-si-jian-tao-v1",
+    "sourceTitle": "床上四件套怎么选？从面料支数到安全类别的判断框架"
+  },
+  {
+    "id": 332,
+    "title": "休闲钓鱼竿",
+    "category": "运动户外",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈"
+    ],
+    "audience": "通用",
+    "interests": [
+      "旅行户外",
+      "运动健身"
+    ],
+    "flags": [],
+    "styles": [
+      "实用"
+    ],
+    "reason": "陪爱钓鱼的家人早起一次，把等鱼上钩的时间也留给聊天",
+    "tip": "先问常去的水域、目标鱼和习惯竿长。",
+    "keywords": "垂钓 钓鱼 钓具",
+    "offers": [
+      {
+        "name": "光威 赤刃六代",
+        "price": 179.9,
+        "sku": "10184595631014"
+      },
+      {
+        "name": "沃鼎 王者神剑三代",
+        "price": 248,
+        "sku": "10138041273905"
+      },
+      {
+        "name": "光威 龙云五代",
+        "price": 429,
+        "sku": "10188104335965"
+      },
+      {
+        "name": "光威 三代海纹极",
+        "price": 488,
+        "sku": "10097282030081"
+      },
+      {
+        "name": "达亿瓦 一击F 45.K",
+        "price": 571.12,
+        "sku": "34542118529"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-qing-liang-zong-he-diao-yu-gan-v1",
+    "sourceTitle": "钓鱼竿怎么选？从长度、调性到硬度的判断框架"
+  },
+  {
+    "id": 333,
+    "title": "匹克球拍",
+    "category": "运动户外",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "运动健身",
+      "旅行户外"
+    ],
+    "flags": [],
+    "styles": [
+      "实用"
+    ],
+    "reason": "约朋友试一项新运动，一人握一把拍，周末就有了固定碰头的理由",
+    "tip": "确认是匹克球拍，区分单支和双拍套装。",
+    "keywords": "pickleball 球拍 双人",
+    "offers": [
+      {
+        "name": "科夫乐 入门玻纤双拍套装",
+        "price": 110,
+        "sku": "10138535394324"
+      },
+      {
+        "name": "维康 T700",
+        "price": 150,
+        "sku": "10121310533597"
+      },
+      {
+        "name": "祥玉红 狼行天下",
+        "price": 161,
+        "sku": "10163976751192"
+      },
+      {
+        "name": "凯威 宇宙双拍套装",
+        "price": 169,
+        "sku": "100095871457"
+      },
+      {
+        "name": "威仕顿 T300",
+        "price": 201,
+        "sku": "100122140489"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-pi-ke-qiu-pai-bo-li-xian-wei-tan-xian-wei-qing-liang-jian-zhen-tao-zhuang-v1",
+    "sourceTitle": "匹克球拍怎么选？材质、重量手感与套装配置的判断框架"
+  },
+  {
+    "id": 334,
+    "title": "游泳眼镜",
+    "category": "运动户外",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学"
+    ],
+    "audience": "通用",
+    "interests": [
+      "运动健身"
+    ],
+    "flags": [
+      "尺寸"
+    ],
+    "styles": [
+      "实用"
+    ],
+    "reason": "给经常游泳的人换一副合脸的泳镜，搭上下一次一起下水的约定",
+    "tip": "先问平光或近视需求，试戴鼻桥和镜圈。",
+    "keywords": "泳镜 泳池 防雾",
+    "offers": [
+      {
+        "name": "WATERTIME 平光竞速泳镜",
+        "price": 122,
+        "sku": "60941169479"
+      },
+      {
+        "name": "WATERTIME 中框镀膜近视泳镜（可调鼻桥）",
+        "price": 129,
+        "sku": "10105157343004"
+      },
+      {
+        "name": "WATERTIME 非镀膜近视泳镜",
+        "price": 158,
+        "sku": "100013114013"
+      },
+      {
+        "name": "WATERTIME 中框镀膜近视泳镜（一体式鼻桥）",
+        "price": 164,
+        "sku": "10049501044499"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-watertime-nan-shi-yong-jing-v1",
+    "sourceTitle": "泳镜怎么选？从镜框形态到镜片度数的判断框架"
+  },
+  {
+    "id": 335,
+    "title": "户外飞盘",
+    "category": "运动户外",
+    "recipients": [
+      "伴侣",
+      "好友",
+      "家人长辈",
+      "同事同学",
+      "孩子"
+    ],
+    "audience": "通用",
+    "interests": [
+      "运动健身",
+      "旅行户外"
+    ],
+    "flags": [],
+    "styles": [
+      "实用"
+    ],
+    "reason": "野餐时从包里拿出来就能让刚认识的朋友们一起动起来",
+    "tip": "按参与者年龄和场地选软盘或运动盘。",
+    "keywords": "草地 野餐 极限飞盘",
+    "offers": [
+      {
+        "name": "爸爸妈妈 20cm夜光飞盘",
+        "price": 14.9,
+        "sku": "100197294919"
+      },
+      {
+        "name": "紫湖 175g极限飞盘",
+        "price": 15.8,
+        "sku": "100021338989"
+      },
+      {
+        "name": "迪卡侬 儿童专用软飞盘",
+        "price": 24.9,
+        "sku": "100319522532"
+      },
+      {
+        "name": "翼鲲飞盘 175g LOGO系列",
+        "price": 49.9,
+        "sku": "100039747426"
+      },
+      {
+        "name": "翼鲲飞盘 175g 竞技款",
+        "price": 49.9,
+        "sku": "100039855866"
+      }
+    ],
+    "source": "https://dir.jd.com/guide/jd-geo-guide-fei-pan-v1",
+    "sourceTitle": "飞盘怎么选？重量、材质与使用场景的判断框架"
+  }
+]

@@ -2,6 +2,10 @@ import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { createRoot } from 'react-dom/client'
 import {
   ArrowRight,
+  Joystick,
+  CarFront,
+  BriefcaseBusiness,
+  Dices,
   Flower2,
   Tickets,
   Fingerprint,
@@ -35,6 +39,7 @@ import {
 import { asset, BudgetEditor, photo, Pills, type Patch } from './common'
 import {
   budgetLabel,
+  forCategory,
   budgets,
   categories,
   defaults,
@@ -57,11 +62,13 @@ import { key, loadList, persist, saveCSV, entireLibrary } from './list'
 import { About, Details, MyList, type Detail } from './details'
 import { BudgetGuide, Guide } from './guide'
 import { Surprises } from './surprises'
+import { GameFilters, gameRoute, isGameRoute, gameHash } from './gaming'
 import './style.css'
 
 const categoryIcons = [
   LayoutGrid,
   Flower2,
+  Gamepad2,
   Tickets,
   Fingerprint,
   Scissors,
@@ -71,11 +78,14 @@ const categoryIcons = [
   House,
   Gem,
   TentTree,
-  Gamepad2,
+  Dices,
   PawPrint,
   Baby,
   Landmark,
   CookingPot,
+  Joystick,
+  CarFront,
+  BriefcaseBusiness,
 ]
 const sorts = ['综合推荐', '价格从低到高', '价格从高到低']
 function Hero({ start }: { start: () => void }) {
@@ -250,6 +260,11 @@ function Card({
     <article className="card">
       <button className="show" onClick={open}>
         <div className="frame">
+          {g.game && (
+            <span className={'estimate platform ' + (g.game.platform === 'Steam' ? 'steam' : 'ns')}>
+              {g.game.platform}
+            </span>
+          )}
           {g.kind && (
             <span className="estimate">{g.kind === 'experience' ? '体验预算' : '筹备预算'}</span>
           )}
@@ -259,8 +274,16 @@ function Card({
           <h3>{g.title}</h3>
           <p>{g.reason}</p>
           <div className="card-line">
-            <strong className="money">{price(offers)}</strong>
-            {(shared.length > 0 || sameStyle) && <small>{shared[0] || '心意契合'}</small>}
+            <strong className="money">
+              {price(offers)}
+              {offers[0].regular && offers[0].regular > offers[0].price ? (
+                <span className="quote-hint">折扣样本</span>
+              ) : offers.every((o) => o.hkd) ? (
+                <span className="quote-hint">港服折算</span>
+              ) : null}
+            </strong>
+            {g.game && <small>{g.game.genre}</small>}
+            {!g.game && (shared.length > 0 || sameStyle) && <small>{shared[0] || '心意契合'}</small>}
           </div>
         </div>
       </button>
@@ -283,7 +306,7 @@ function Applied({ f, patch, reset }: { f: Filters; patch: Patch; reset: () => v
   if (f.min || f.max !== null) chips.push([budgetLabel(f), { min: 0, max: null }])
   if (f.style) chips.push([f.style, { style: '' }])
   if (f.q) chips.push(['“' + f.q + '”', { q: '' }])
-  if (f.category !== '全部') chips.push([f.category, { category: '全部' }])
+  if (f.category !== '全部' && f.category !== '游戏精选') chips.push([f.category, forCategory('全部')])
   for (const x of f.interests) chips.push([x, { interests: toggle(f.interests, x) }])
   for (const x of f.avoid) chips.push(['排除' + x, { avoid: toggle(f.avoid, x) }])
   if (!chips.length) return null
@@ -305,6 +328,7 @@ function App() {
   const [f, set] = useState({
       ...defaults,
       category: location.hash === '#flowers' ? '鲜花绿植' : '全部',
+      ...gameRoute(location.hash),
     }),
     [guided, guideMode] = useState(false)
   const [modal, show] = useState(location.hash === '#surprises' ? 'surprises' : ''),
@@ -322,8 +346,14 @@ function App() {
   const pool = select(f)
   const picks = guided ? shortlist(pool, f) : pool
   const results = moreMatches ? pool : picks
-  const custom = guided || !!f.q.trim()
+  const gaming = f.category === '游戏精选'
+  const custom = guided || !!f.q.trim() || gaming
   const patch: Patch = (value) => {
+    if (value.category !== undefined || value.platform !== undefined) {
+      const category = value.category ?? f.category
+      if (category === '游戏精选') history.replaceState(null, '', gameHash(value.platform ?? f.platform))
+      else if (isGameRoute(location.hash)) history.replaceState(null, '', '#discover')
+    }
     set((prev) => ({ ...prev, ...value }))
     more(16)
     includeAll(false)
@@ -344,6 +374,10 @@ function App() {
       open(undefined)
       show(location.hash === '#surprises' ? 'surprises' : '')
       if (location.hash === '#flowers') patch({ ...defaults, category: '鲜花绿植' })
+      if (isGameRoute(location.hash)) {
+        patch({ ...defaults, ...gameRoute(location.hash) })
+        guideMode(false)
+      }
     }
     function sync(e: StorageEvent) {
       if (e.key === key) update(loadList())
@@ -399,10 +433,10 @@ function App() {
     open(undefined)
   }
   function finish(value: Filters, personal: boolean) {
-    patch(value)
-    guideMode(personal)
     close()
     goList(false)
+    patch(value)
+    guideMode(personal)
     if (!personal) requestAnimationFrame(() => catalog.current?.scrollIntoView())
   }
   function start() {
@@ -475,7 +509,7 @@ function App() {
             <input
               ref={search}
               type="text"
-              placeholder="搜索礼物或品牌"
+              placeholder="搜索礼物、游戏或品牌"
               aria-label="搜索礼物、品牌或兴趣"
               value={f.q}
               onChange={(e) => {
@@ -528,7 +562,7 @@ function App() {
                       className={x === f.category ? 'active' : ''}
                       key={x}
                       aria-pressed={x === f.category}
-                      onClick={() => patch({ category: x })}
+                      onClick={() => patch(forCategory(x))}
                     >
                       <Icon size={17} />
                       {x}
@@ -540,6 +574,7 @@ function App() {
                   <ChevronDown size={14} />
                 </button>
               </div>
+              {gaming && <GameFilters f={f} patch={patch} />}
               <Applied f={f} patch={patch} reset={reset} />
               {guided && results.length > 0 && nextOptions.length > 0 && (
                 <div className="refine">

@@ -313,3 +313,117 @@ Row 4 column 2: 毛绒包挂
 Row 4 column 3: 解压捏捏乐
 Row 4 column 4: 桌面微景观
 ```
+
+## 游戏与生活 256 至 335
+
+五组 4 × 4 网格分别对应 Steam、任天堂、游戏装备、自驾与办公、居家与户外。游戏主题使用原创微缩场景，商品说明以对应商店和实体包装为准。各图组从左到右按行切分后置于 `public/images`，编号即礼物 ID。
+
+### 256 至 271
+
+```text
+Use case: premium editorial gift catalog. Make one LANDSCAPE 3:2 full-bleed contact sheet. EXACT 4x4 grid: four columns each exactly 25% wide and four rows each exactly 25% high, no gaps at all. 16 separate photographs from the list, one each, with perfectly straight cell edges, no borders. No text anywhere, no logos/brands or labels, no QR codes, no price, no watermark, no captions. Miniature handcrafted world dioramas for videogame themes, charming finely textured colored clay, macro tilt-shift, rich cinematic lighting, rich muted hues, shallow depth of field, object focused, no recognizable videogame characters, no game UI, original designs. Show the whole little scene with depth, against softly blurred pastel backgrounds that extend to the edges of every cell. Each photograph shows the complete subject centered within the inner 75% of its cell. No people, no collage within cells. Respect this exact order.
+Row 1, col 1: joint workshop with two dolls made from yarn and wood, yarn ball and tiny hammer
+Row 1, col 2: wooden farm house, pumpkin vegetable patch in bloom and windmill
+Row 1, col 3: small lively kitchen with soup bubbling and two white chef hats
+Row 1, col 4: fantasy castle and a futuristic city each half of a tiny floating island
+Row 2, col 1: two round glowing orange and blue doorways with a silver cube puzzle
+Row 2, col 2: tiny moving truck stacked with mint sofa and brown boxes
+Row 2, col 3: white soft figurine climbing a tilted stone puzzle arch in clouds
+Row 2, col 4: tiny blue underground crystal cave with old lantern and beetle on a rock
+Row 3, col 1: miniature mechanized factory with gears and conveyor belt
+Row 3, col 2: ferry with tiny stacked cabins beneath golden stars on a midnight lake
+Row 3, col 3: miniature gothic tower with vines and a flaming purple torch
+Row 3, col 4: teal high-pressure washer cleaning a tiny muddy garden patio
+Row 4, col 1: magical paper cards fanned out beside a miniature mountain tower and ruby
+Row 4, col 2: tiny campfire with a camping tent and firs under a moon
+Row 4, col 3: forest mountain hiking trail with wooden lookout tower summer sun
+Row 4, col 4: tiny vintage orange rally car on a serpentine dirt road in pine forest
+```
+
+### 272 至 287
+
+```text
+Use case: premium editorial gift catalog. Make one LANDSCAPE 3:2 full-bleed contact sheet. EXACT 4x4 grid: four columns each exactly 25% wide and four rows each exactly 25% high, no gaps at all. 16 separate photographs from the list, one each, with perfectly straight cell edges, no borders. No text anywhere, no logos/brands or labels, no QR codes, no price, no watermark, no captions. Miniature handcrafted world dioramas for videogame themes, charming finely textured colored clay, macro tilt-shift, rich cinematic lighting, rich muted hues, shallow depth of field, object focused, no recognizable videogame characters, no game UI, original designs. Show the whole little scene with depth, against softly blurred pastel backgrounds that extend to the edges of every cell. Each photograph shows the complete subject centered within the inner 75% of its cell. No people, no collage within cells. Respect this exact order.
+Row 1, col 1: blue go kart beside checkered finish flag and colorful curving tracks
+Row 1, col 2: epic grassy stone ruins with emerald floating islands in the clouds
+Row 1, col 3: cozy coastal island beach bungalow with apple tree and mailbox
+Row 1, col 4: whimsical pink and mint side-scrolling landscape of rolling toy hills with flowers
+Row 2, col 1: tiny overgrown city buildings with colorful flowers and a yellow star
+Row 2, col 2: festive pastel board game stage with chunky dice, bunting and golden stars
+Row 2, col 3: sunny badminton and tennis court with racquets and balls
+Row 2, col 4: dark gray hand exercise ring with yoga mat and blue leg strap
+Row 3, col 1: two decorative red and violet fantasy eggs in grass and pale mountains
+Row 3, col 2: tiny airship flying over a cheerful colorful city in the clouds
+Row 3, col 3: a green glowing spooky haunted hotel with an old fashioned vacuum cleaner outside
+Row 3, col 4: colorful splashes of purple and neon lime paint on toy skatepark
+Row 4, col 1: a tiny floating combat arena with spotlights and blazing sparks
+Row 4, col 2: garden of oversized leaves and flowers with a little red rocket and colorful seedling sprouts
+Row 4, col 3: open world dusty road with 2 golden small karts in a desert canyon
+Row 4, col 4: giant wooden barrel, huge sparkling gold bananas and teal underground gems
+```
+
+### 288 至 303
+
+```text
+Use case: premium editorial gift catalog. Make one LANDSCAPE 3:2 full-bleed contact sheet. EXACT 4x4 grid: four columns each exactly 25% wide and four rows each exactly 25% high, no gaps at all. 16 separate photographs from the list, one each, with perfectly straight cell edges, no borders. No text anywhere, no logos/brands or labels, no QR codes, no price, no watermark, no captions. Elegant independent lifestyle product photography for a premium Chinese birthday gift catalog. Large crisp subjects with gentle sunlight, daylight studio, real tactile products, soft shadow, ivory, muted salmon peach, mint, light sand and powder blue backgrounds alternate, hints of natural props. Each photograph shows the complete subject centered within the inner 75% of its cell. No people, no collage within cells. Respect this exact order.
+Row 1, col 1: hard shell zipped travel pouch for portable gaming console
+Row 1, col 2: open game cartridge organizer showing neat rows of tiny black cartridges
+Row 1, col 3: black professional wireless video game controller
+Row 1, col 4: blue and red detachable mini controllers pair
+Row 2, col 1: desktop charging dock cradling two small detachable controllers
+Row 2, col 2: wide black handheld gaming computer built-in joysticks, display shows a tranquil mountain
+Row 2, col 3: black and cream over-ear gaming headset with mic
+Row 2, col 4: high refresh monitor desk matte black display blue wallpaper
+Row 3, col 1: gaming racing simulator steering wheel and pedals
+Row 3, col 2: padded gaming chair
+Row 3, col 3: navy long wide mouse desk mat
+Row 3, col 4: desktop gamepad stand holding two controllers
+Row 4, col 1: arcade fighting stick with colorful buttons
+Row 4, col 2: mini table football foosball game
+Row 4, col 3: colorful abstract family party card deck
+Row 4, col 4: wood chessboard and chess pieces
+```
+
+### 304 至 319
+
+```text
+Use case: premium editorial gift catalog. Make one LANDSCAPE 3:2 full-bleed contact sheet. EXACT 4x4 grid: four columns each exactly 25% wide and four rows each exactly 25% high, no gaps at all. 16 separate photographs from the list, one each, with perfectly straight cell edges, no borders. No text anywhere, no logos/brands or labels, no QR codes, no price, no watermark, no captions. Elegant independent lifestyle product photography for a premium Chinese birthday gift catalog. Large crisp subjects with gentle sunlight, daylight studio, real tactile products, soft shadow, ivory, muted salmon peach, mint, light sand and powder blue backgrounds alternate, hints of natural props. Each photograph shows the complete subject centered within the inner 75% of its cell. No people, no collage within cells. Respect this exact order.
+Row 1, col 1: phone holder on car dashboard
+Row 1, col 2: dash camera mounted on front windshield
+Row 1, col 3: compact wireless car vacuum
+Row 1, col 4: portable car tire inflator with hose
+Row 2, col 1: car vent fragrance clip
+Row 2, col 2: electric car cooler filled with fruit
+Row 2, col 3: canvas car trunk organizer
+Row 2, col 4: water hose spray gun washing a car
+Row 3, col 1: reading task desk lamp
+Row 3, col 2: ergonomic mesh back office chair
+Row 3, col 3: monitor arm mounted on desk
+Row 3, col 4: metal laptop stand
+Row 4, col 1: desktop wooden storage shelf
+Row 4, col 2: small red tomato shaped mechanical timer
+Row 4, col 3: compact paper shredder
+Row 4, col 4: cute portable label printer
+```
+
+### 320 至 335
+
+```text
+Use case: premium editorial gift catalog. Make one LANDSCAPE 3:2 full-bleed contact sheet. EXACT 4x4 grid: four columns each exactly 25% wide and four rows each exactly 25% high, no gaps at all. 16 separate photographs from the list, one each, with perfectly straight cell edges, no borders. No text anywhere, no logos/brands or labels, no QR codes, no price, no watermark, no captions. Elegant independent lifestyle product photography for a premium Chinese birthday gift catalog. Large crisp subjects with gentle sunlight, daylight studio, real tactile products, soft shadow, ivory, muted salmon peach, mint, light sand and powder blue backgrounds alternate, hints of natural props. Each photograph shows the complete subject centered within the inner 75% of its cell. No people, no collage within cells. Respect this exact order.
+Row 1, col 1: rectangular balcony vegetable planter with herbs
+Row 1, col 2: bowl of assorted succulent plants
+Row 1, col 3: garden trowel rake and gloves gift set
+Row 1, col 4: sage green watering can
+Row 2, col 1: electric hand beater mixer
+Row 2, col 2: electronic kitchen scale and flour
+Row 2, col 3: countertop ice cube maker
+Row 2, col 4: electric hotpot pot for dinner
+Row 3, col 1: small countertop baking oven
+Row 3, col 2: handheld garment steamer
+Row 3, col 3: white noise machine on nightstand
+Row 3, col 4: silk bedding sheet and pillows
+Row 4, col 1: fishing pole with reel on dock
+Row 4, col 2: two pickleball paddles and yellow perforated ball
+Row 4, col 3: blue swimming goggles
+Row 4, col 4: coral frisbee on lawn
+```

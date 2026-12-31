@@ -1,8 +1,27 @@
 import data from './gifts.json'
 import expanded from './expanded.json'
+import playLife from './play-life.json'
 
-export type Offer = { name: string; price: number; sku?: string; url?: string; reference?: string }
+export type Game = { platform: string; genre: string; modes: string[]; systems?: string[] }
+export const platforms = ['Steam', 'Switch', 'Switch 2']
+export const playModes = ['单人', '同屏双人', '在线联机', '多人聚会', '体感运动']
+export const steamGuide = 'https://help.steampowered.com/zh-cn/faqs/view/2C02-3563-B72F-F117'
+export const switchGuide = 'https://support.nintendo.com/hk/switch/support/usage_soft/index.html'
+export const mainlandNotice =
+  'https://www.nintendoswitch.com.cn/topics/57ea6913-1a17-4afa-b325-a1a1a8596e15'
+export const exchangeGuide =
+  'https://www.chinamoney.com.cn/chinese/ccprnoticecontent/index.html?searchDate=2026-12-30'
+export type Offer = {
+  regular?: number
+  hkd?: number
+  name: string
+  price: number
+  sku?: string
+  url?: string
+  reference?: string
+}
 export type Gift = {
+  game?: Game
   kind?: string
   inspiration?: string
   id: number
@@ -23,19 +42,29 @@ export type Gift = {
 const original = data.map((g) =>
   [21, 35].includes(g.id) ? { ...g, category: '鲜花绿植', interests: [...g.interests, '花草园艺'] } : g,
 )
-export const gifts: Gift[] = [...original, ...expanded]
+export const gifts: Gift[] = [...original, ...expanded, ...playLife]
 export const marketCount = gifts.reduce((n, g) => n + (g.kind ? 0 : g.offers.length), 0)
 export const sourceFor = (g: Gift, o: Offer) => o.reference ?? g.source
-export const estimate = (g: Gift) =>
-  g.kind === 'experience' ? '体验预算' : g.kind ? '筹备预算' : '参考价'
+export const estimate = (g: Gift, o?: Offer) =>
+  o?.hkd
+    ? '港币折合约'
+    : g.game?.platform === 'Steam'
+      ? 'Steam 样本价'
+      : g.kind === 'experience'
+        ? '体验预算'
+        : g.kind
+          ? '筹备预算'
+          : '参考价'
 // Mix flowers, keepsakes, outings and goods on the first screen and rotate categories thereafter.
 const featured = [
-  1, 65, 103, 80, 7, 119, 135, 96, 64, 90, 112, 161, 35, 241, 234, 134, 66, 83, 100, 230, 121, 212, 140,
-  207, 86, 91, 114, 101, 77, 92, 74, 85,
+  1, 65, 256, 80, 103, 272, 119, 96, 7, 304, 112, 161, 35, 241, 234, 290, 66, 83, 257, 274, 258, 286,
+  100, 230, 121, 212, 140, 207, 86, 91, 114, 101, 77, 92, 74, 85, 263, 273, 259, 278, 264, 279, 260, 277,
+  265, 276,
 ]
 export const categories = [
   '全部',
   '鲜花绿植',
+  '游戏精选',
   '约会体验',
   '专属定制',
   '手作惊喜',
@@ -50,6 +79,9 @@ export const categories = [
   '亲子成长',
   '文化艺术',
   '厨房餐具',
+  '游戏装备',
+  '汽车出行',
+  '办公学习',
 ]
 const byCategory = categories
   .slice(1)
@@ -83,6 +115,7 @@ export const interests = [
   '宠物陪伴',
   '亲子探索',
   '艺术文创',
+  '汽车自驾',
 ]
 export const styles = ['实用', '浪漫', '有趣', '纪念']
 export const flags = ['香味', '食品', '电子', '尺寸', '易碎', '动手']
@@ -96,6 +129,9 @@ export const budgets = [
 ]
 export type Range = { min: number; max: number | null }
 export type Filters = Range & {
+  platform: string
+  mode: string
+  boxed: boolean
   who: string
   gender: string
   category: string
@@ -110,6 +146,9 @@ export const defaults: Filters = {
   min: 0,
   max: null,
   who: '',
+  platform: '',
+  mode: '',
+  boxed: false,
   gender: '',
   category: '全部',
   q: '',
@@ -143,17 +182,65 @@ export const price = (offers: Offer[]) => {
 export const toggle = <T>(items: T[], item: T) =>
   items.includes(item) ? items.filter((x) => x !== item) : [...items, item]
 
-const normalize = (s: string) => s.toLowerCase().replace(/\s/g, '')
+const normalize = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/[\s！!：:·]/g, '')
+    .replaceAll('马里奥', '马力欧')
+export const forCategory = (category: string): Partial<Filters> => ({
+  category,
+  platform: '',
+  mode: '',
+  boxed: false,
+})
+const platformPattern = /(?:steam(?!\s*deck)|switch\s*2(?!\d)|ns2(?!\d)|switch|\bns\b)/i
+const platformName = (s: string) => (/steam/i.test(s) ? 'Steam' : /2/.test(s) ? 'Switch 2' : 'Switch')
+const modePattern =
+  /(?:同屏|同机|双人|两人|2人|两个人一起|本地合作|联机|联网|线上|异地|聚会|派对|多人|体感|单人|独玩|一个人玩)/
+function playMode(text: string) {
+  if (/联机|联网|线上|异地/.test(text)) return '在线联机'
+  if (/体感/.test(text)) return '体感运动'
+  if (/同屏|同机|双人|两人|2人|两个人一起|本地合作/.test(text)) return '同屏双人'
+  if (/多人|聚会|派对/.test(text)) return '多人聚会'
+  if (/单人|独玩|一个人玩/.test(text)) return '单人'
+  return ''
+}
 function matchingOffers(g: Gift, f: Filters) {
-  const keywords = f.q.trim().split(/\s+/).map(normalize)
-  const text = [g.title, g.category, ...g.interests, g.keywords, ...g.styles].map(normalize).join('|')
-  const matches = g.offers.filter((o) =>
-    keywords.every((k) => text.includes(k) || normalize(o.name).includes(k)),
+  const keywords = f.q
+    .trim()
+    .replace(/switch\s+2(?!\d)/gi, 'switch2')
+    .replace(/^(steam|switch2?|ns2?)(双人|同屏|聚会|联机|单人|体感|游戏|卡带|手柄)/i, '$1 $2')
+    .replace(/(双人|同屏|联机|单人|体感|聚会)游戏$/, '$1 游戏')
+    .split(/\s+/)
+    .map(normalize)
+  if (!g.game && keywords.includes('游戏') && keywords.some((k) => /^(?:steam|switch2?|ns2?)$/.test(k)))
+    return []
+  const text = [
+    g.title,
+    g.category,
+    ...g.interests,
+    g.keywords,
+    ...g.styles,
+    ...(g.game ? [g.game.platform, g.game.genre, ...g.game.modes, ...(g.game.systems ?? [])] : []),
+  ]
+    .map(normalize)
+    .join('|')
+  const matches = g.offers.filter(
+    (o) =>
+      (!f.boxed || (g.game && !!o.sku)) &&
+      keywords.every((k) => {
+        if (/^ns2?$/.test(k)) return g.game?.platform === (k === 'ns2' ? 'Switch 2' : 'Switch')
+        if (g.game && /^switch2?$/.test(k)) return normalize(g.game.platform) === k
+        if (g.game && ['实体卡', '实体卡带', '卡带'].includes(k)) return !!o.sku
+        return text.includes(k) || normalize(o.name).includes(k)
+      }),
   )
   return matches.filter((o) => inBudget(o, f))
 }
 export function select(f: Filters, collection = gifts) {
   const results = collection.flatMap((g) => {
+    if (f.platform && g.game?.platform !== f.platform) return []
+    if (f.mode && !g.game?.modes.includes(f.mode)) return []
     if (f.marketOnly && g.kind) return []
     if (f.category !== '全部' && g.category !== f.category) return []
     if (f.who && f.who !== '自己' && !g.recipients.includes(f.who)) return []
@@ -194,17 +281,19 @@ const interestWords: Record<string, RegExp> = {
   摄影记录: /摄影|相机|拍照|拍立得|照片|旅拍/,
   音乐影音: /听歌|音乐|耳机|音[响箱]|追剧|电影|唱歌/,
   美妆香氛: /护肤|化妆|美妆|香水|香氛|香薰|口红/,
-  运动健身: /爱运动|运动|打球|跑步|骑行|健身|瑜伽/,
+  运动健身: /爱运动|运动|打球|跑步|骑行|健身|瑜伽|游泳|匹克球/,
   咖啡茶饮: /咖啡|茶|手冲/,
   手作拼搭: /画画|积木|搭建|拼装|手工|手作|拼图|乐高|陶艺|拼豆|编织|钩织|簇绒|diy/i,
   家居布置: /宅家|装饰|家居|绿植|布置|租房/,
-  游戏数码: /游戏|数码|键盘|电竞|电脑/,
+  游戏数码: /游戏|数码|键盘|电竞|电脑|steam|switch|任天堂|手柄|联机|桌游|掌机/i,
+  汽车自驾: /自驾|车载|汽车|开车|新车|车主|爱车/,
   穿搭配饰: /穿搭|时尚|饰[物品]|首饰|项链|包包/,
-  旅行户外: /露营|旅行|旅游|徒步|爬山|户外/,
+  旅行户外: /露营|旅行|旅游|徒步|爬山|户外|钓鱼|垂钓|飞盘/,
   阅读书写: /读书|看书|阅读|钢笔|手账|写字/,
   美食甜点: /美食|吃货|甜[品点食]|零食|巧克力|饼干|蛋糕/,
-  日常通勤: /通勤|上班|工作|办公/,
-  花草园艺: /鲜花|花束|送花|花艺|绿植|玫瑰|雏菊|满天星|向日葵|康乃馨|百合|绣球|郁金香|洋桔梗|蝴蝶兰/,
+  日常通勤: /通勤|上班|工作|办公|备考|学习/,
+  花草园艺:
+    /鲜花|花束|送花|花艺|绿植|玫瑰|雏菊|满天星|向日葵|康乃馨|百合|绣球|郁金香|洋桔梗|蝴蝶兰|阳台种菜|园艺/,
   约会出游: /约会|体验|双人|陶艺|脱口秀|卡丁车|温泉|水族馆|天文馆|攀岩|演出/,
   宠物陪伴: /萌宠|宠物|猫|狗|毛孩子/,
   亲子探索: /亲子|宝宝|绘本|科学实验/,
@@ -252,6 +341,7 @@ export function parseWish(text: string): Partial<Filters> {
     九: 9,
   }
   const value = positive
+    .replace(/(?:switch|ns)\s*2(?!\d)/gi, '')
     .replace(/\s|(?<=\d)[,，](?=\d{3}\b)/g, '')
     .replace(/([一二两三四五六七八九])([十百千])/g, (_, n, u) =>
       String(digits[n] * (u === '千' ? 1000 : u === '百' ? 100 : 10)),
@@ -288,6 +378,33 @@ export function parseWish(text: string): Partial<Filters> {
   else if (/送花|想买花|想要花|订花|想送一束花/.test(positive)) out.q = '送花'
   else if (!out.q && /定制|手作体验|约会体验|双人体验/.test(positive))
     out.category = positive.includes('定制') ? '专属定制' : '约会体验'
+  const equipment = positive.match(
+    /steam\s*deck|游戏耳机|掌机|摇杆|手柄|电竞椅|鼠标垫|游戏方向盘|卡带收纳|收纳包|底座/i,
+  )
+  const platform = positive.match(platformPattern)
+  const known = playLife
+    .filter((g) => g.game && normalize(positive).includes(normalize(g.title)))
+    .sort((a, b) => b.title.length - a.title.length)[0]
+  const nickname = positive.match(
+    /动森|马车8|马车世界|分手厨房|星露谷|奥德赛|皮克敏|喷射战士|卡比|塞尔达|健身环|联机版|宝可梦|王国之泪|马里奥赛车|马力欧赛车|大乱斗/,
+  )
+  if (equipment) {
+    out.q = /steam/i.test(equipment[0])
+      ? 'Steam Deck'
+      : equipment[0] === '游戏方向盘'
+        ? '方向盘'
+        : equipment[0]
+    if (platform && /手柄/.test(equipment[0]))
+      out.q = platformName(platform[0]) === 'Steam' ? '手柄' : 'Switch 手柄'
+  } else if (platform || known || nickname || /任天堂|游戏|主机|联机|开黑/.test(positive)) {
+    out.category = '游戏精选'
+    if (platform) out.platform = platformName(platform[0])
+    else if (/任天堂/.test(positive)) out.q = '任天堂'
+    if (known || nickname) out.q = known?.title ?? nickname![0]
+    const intent = known ? positive.replace(known.title, '') : positive
+    if (modePattern.test(intent) && !nickname?.[0].includes('联机版')) out.mode = playMode(intent)
+    if (/实体卡|卡带/.test(positive)) out.boxed = true
+  } else if (/汽车|车载|开车|自驾|车主/.test(positive) && !out.q) out.category = '汽车出行'
   const style = styles.find((s) => positive.includes(s))
   if (style) out.style = style
   return out

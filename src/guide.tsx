@@ -9,6 +9,9 @@ import {
   genders,
   interests,
   parseWish,
+  platforms,
+  playModes,
+  forCategory,
   recipients,
   select,
   shortlist,
@@ -58,6 +61,9 @@ export function Guide({
   const count = shortlist(select(f), f).length
   const summary = [
     f.who,
+    f.platform,
+    f.mode,
+    f.boxed ? '实体卡' : '',
     f.gender,
     f.marketOnly ? '仅商品参考价' : '',
     f.q,
@@ -167,6 +173,35 @@ export function Guide({
                 current={f.style}
                 choose={(style) => patch({ style: f.style === style ? '' : style })}
               />
+              {(f.category === '游戏精选' ||
+                (f.interests.includes('游戏数码') && f.category === '全部')) && (
+                <>
+                  <h4>平时在哪玩？</h4>
+                  <Pills
+                    items={['都可以', ...platforms]}
+                    current={f.platform || '都可以'}
+                    choose={(s) =>
+                      patch(
+                        s === '都可以'
+                          ? forCategory('全部')
+                          : {
+                              category: '游戏精选',
+                              platform: s,
+                              boxed: s === 'Steam' ? false : f.boxed,
+                            },
+                      )
+                    }
+                  />
+                  <h4>
+                    想怎么玩？ <small>可跳过</small>
+                  </h4>
+                  <Pills
+                    items={playModes}
+                    current={f.mode}
+                    choose={(s) => patch({ category: '游戏精选', mode: s === f.mode ? '' : s })}
+                  />
+                </>
+              )}
               <h4>
                 先排除这些 <small>可多选</small>
               </h4>

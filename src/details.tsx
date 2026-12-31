@@ -14,6 +14,8 @@ import {
 import { Dialog, photo } from './common'
 import {
   estimate,
+  steamGuide,
+  switchGuide,
   marketCount,
   sourceFor,
   gifts,
@@ -24,6 +26,7 @@ import {
   type Gift,
   type Offer,
 } from './catalog'
+import { PlayInfo, GamePrice } from './gaming'
 import { asText, choices, saveCSV, type Favorite } from './list'
 
 export type Detail = { g: Gift; offers: Offer[]; initial?: Offer }
@@ -43,6 +46,8 @@ export function Details({
   const [offer, set] = useState(
     item.initial || offers.find((x) => x === g.offers[saved?.index ?? -1]) || offers[0],
   )
+  const game = g.game,
+    steam = game?.platform === 'Steam'
   const event = g.kind === 'experience'
   const source = sourceFor(g, offer)
   const same = g.offers[saved?.index ?? -1] === offer
@@ -53,14 +58,15 @@ export function Details({
         <img src={photo(g.id)} alt={g.title + '示意图'} />
         <div className="detail-copy">
           <div className="labels">
-            {[g.category, ...g.styles].map((x) => (
+            {(game ? [game.platform, game.genre] : [g.category, ...g.styles]).map((x) => (
               <span key={x}>{x}</span>
             ))}
           </div>
           <h2>{g.title}</h2>
-          <strong className="money">{price(offers)}</strong>
-          <small>{estimate(g)}</small>
+          <strong className="money">{price(game || !offers.includes(offer) ? [offer] : offers)}</strong>
+          <small>{estimate(g, offer)}</small>
           <p>{g.reason}。</p>
+          {game && <PlayInfo g={g} offer={offer} />}
           <div className="tip">
             <Lightbulb size={17} />
             {g.tip}
@@ -69,7 +75,15 @@ export function Details({
       </div>
       <div className="variant-panel">
         <div className="row-title">
-          <h3>{g.kind ? '选择预算方案' : g.offers.length > 1 ? '选一个参考款' : '参考款'}</h3>
+          <h3>
+            {game
+              ? '版本与价格'
+              : g.kind
+                ? '选择预算方案'
+                : g.offers.length > 1
+                  ? '选一个参考款'
+                  : '参考款'}
+          </h3>
           {!(g.kind === 'plan' && !source.includes('hua.com')) && (
             <a
               target="_blank"
@@ -77,7 +91,18 @@ export function Details({
               href={source}
               title={offer.reference ? '京东选购指南' : g.sourceTitle}
             >
-              {event ? '体验参考' : g.kind ? '花材搭配' : '京东参考来源'} <ExternalLink size={13} />
+              {steam
+                ? 'Steam 商店'
+                : game
+                  ? offer.sku
+                    ? '京东来源'
+                    : '任天堂香港'
+                  : event
+                    ? '体验参考'
+                    : g.kind
+                      ? '花材搭配'
+                      : '京东参考来源'}{' '}
+              <ExternalLink size={13} />
             </a>
           )}
         </div>
@@ -92,6 +117,9 @@ export function Details({
               <span className="radio">{offer === x && <Check size={13} />}</span>
               <span>
                 {x.name}
+                {x.regular && x.regular > x.price && <small>原价 ¥{x.regular} · 采集时折扣</small>}
+                {x.hkd && <small>人民币折算 · 自购参考</small>}
+                {game && x.sku && <small>实体卡带</small>}
                 {!offers.includes(x) && <small>当前筛选外</small>}
               </span>
               <b>¥{x.price}</b>
@@ -104,9 +132,13 @@ export function Details({
           </button>
         )}
         <div className="fine detail-note">
-          {g.kind
-            ? '预算由编辑估算，图片为 AI 示意图。请按当地档期、人数或规格询价。'
-            : '图片为 AI 示意图，具体外观、价格和库存以商家为准。'}
+          {game ? (
+            <GamePrice offer={offer} />
+          ) : g.kind ? (
+            '预算由编辑估算，图片为 AI 示意图。请按当地档期、人数或规格询价。'
+          ) : (
+            '图片为 AI 示意图，具体外观、价格和库存以商家为准。'
+          )}
           {event && (
             <a target="_blank" href={source} rel="noreferrer">
               {g.sourceTitle} <ArrowUpRight size={13} />
@@ -118,7 +150,12 @@ export function Details({
               <ArrowUpRight size={13} />
             </a>
           )}
-          {!g.kind && (
+          {game && !steam && offer.sku && (
+            <a href={g.source} target="_blank" rel="noreferrer">
+              任天堂介绍 ↗
+            </a>
+          )}
+          {!g.kind && !game && (
             <a href={jdSearch(g.title)} target="_blank" rel="noreferrer">
               京东比价 <ArrowUpRight size={13} />
             </a>
@@ -134,16 +171,42 @@ export function Details({
           </button>
           <a
             className="outline"
-            href={event ? source : taobao(g.kind ? g.title : offer.name)}
+            href={
+              steam
+                ? steamGuide
+                : game
+                  ? offer.hkd
+                    ? jdSearch(game.platform + ' ' + g.title + ' 实体卡带')
+                    : switchGuide
+                  : event
+                    ? source
+                    : taobao(g.kind ? g.title : offer.name)
+            }
             target="_blank"
             rel="noreferrer"
           >
-            {event ? '看案例' : '淘宝比价'}
+            {steam
+              ? '赠礼说明'
+              : game
+                ? offer.hkd
+                  ? '搜卡带'
+                  : '版本说明'
+                : event
+                  ? '看案例'
+                  : '淘宝比价'}
             <ArrowUpRight size={15} />
           </a>
           <a className="primary" href={offerUrl(offer)} target="_blank" rel="noreferrer">
             <ShoppingBag size={17} />
-            {event ? '地图找店' : offer.sku ? '去京东看看' : '京东搜索'}
+            {steam
+              ? '去 Steam'
+              : offer.hkd
+                ? '任天堂'
+                : event
+                  ? '地图找店'
+                  : offer.sku
+                    ? '去京东看看'
+                    : '京东搜索'}
           </a>
         </div>
       </div>
@@ -222,7 +285,7 @@ export function MyList({ entries, save, open, home, notice }: ListProps) {
                 <div>
                   <h3>
                     {g.title}
-                    {g.kind && <small> · {estimate(g)}</small>}
+                    {(g.game || g.kind) && <small> · {estimate(g, offer)}</small>}
                   </h3>
                   <p>{g.reason}</p>
                   <span className="print-only">{offer.name}</span>
@@ -241,7 +304,15 @@ export function MyList({ entries, save, open, home, notice }: ListProps) {
               </select>
               <strong>¥{offer.price}</strong>
               <a target="_blank" href={offerUrl(offer)} rel="noreferrer">
-                {g.kind === 'experience' ? '找场地' : offer.sku ? '去京东' : '搜同款'}
+                {offer.regular
+                  ? 'Steam'
+                  : offer.hkd
+                    ? '任天堂'
+                    : g.kind === 'experience'
+                      ? '找场地'
+                      : offer.sku
+                        ? '去京东'
+                        : '搜同款'}
                 <ArrowUpRight size={15} />
               </a>
               <button className="icon" aria-label={'移除' + g.title} onClick={() => save(g)}>
@@ -279,9 +350,9 @@ export function About({ close }: { close: () => void }) {
         <h2>数据与隐私</h2>
         <h4>价格从哪里来？</h4>
         <p>
-          共 {gifts.length} 个方向，含 {marketCount} 条京东商品参考记录和{' '}
-          {gifts.filter((g) => g.kind).length} 个按预算策划的方向。2026 年 12
-          月整理，价格区间取当前匹配款的最低与最高值。体验与筹备预算是编辑估算，详情中的网站和报道供了解项目，实际收费请咨询商家。
+          共 {gifts.length} 个方向，含 {marketCount} 条京东、Steam 及任天堂商品参考记录和{' '}
+          {gifts.filter((g) => g.kind).length} 个按预算策划的方向。2026 年 12 月整理。Steam
+          价包含采集时折扣，港服下载版按人民币折算。价格区间取当前匹配款的最低与最高值。体验与筹备预算是编辑估算，详情中的网站和报道供了解项目，实际收费请咨询商家。
         </p>
         <h4>为什么推荐给我？</h4>
         <p>
